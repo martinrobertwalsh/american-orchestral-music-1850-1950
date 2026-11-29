@@ -1,5 +1,6 @@
+import {HadleySymphonyReview} from './HadleySymphonyReview';
 import React, { useEffect, useState } from 'react';
-import { ArrowUp, ArrowLeft, BookOpen, ExternalLink, Play, Volume2, X, ZoomIn } from 'lucide-react';
+import { ArrowUp, ArrowLeft, BookOpen, Play, Volume2, X, ZoomIn } from 'lucide-react';
 import { QuaversIcon } from './QuaversIcon';
 import { FramedYouTubePlayer } from './FramedYouTubePlayer';
 import { ScoreSnippetTrigger } from './ScoreSnippetTrigger';
@@ -245,6 +246,7 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
                 </>
               }
             />
+            <HadleySymphonyReview/>
             <button
               type="button"
               onClick={() => setIsProgrammeNoteOpen(true)}
@@ -300,57 +302,6 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
               modalTitle="Score excerpt"
               modalSubtitle="Symphonic Fantasia in E-flat major, Op. 46 (G. Schirmer, 1907)"
             />
-          </div>
-        </section>
-
-        {/* Early Reviews of Symphony No. 1 */}
-        <section
-          id="hadley-early-reviews"
-          className="mt-14 pt-8 border-t-2 border-stone-300/70 scroll-mt-20"
-        >
-          <h2 className="font-serif text-2xl sm:text-3xl font-bold text-stone-900 text-center mb-8 pb-4 border-b border-stone-200">
-            Early reviews of Henry Hadley&rsquo;s First Symphony, <em>Youth and Life</em>
-          </h2>
-
-          <div className="font-serif text-stone-800 text-lg sm:text-xl leading-relaxed space-y-6 text-left">
-            <p>
-              Rupert Hughes praised the symphony&rsquo;s vitality in <em>Contemporary American Composers</em> (pp. 242&ndash;244), writing that it &ldquo;has blood and heart in it&rdquo; and describing Hadley&rsquo;s orchestration as &ldquo;mature, fervent, and certain.&rdquo; Hughes heard a struggle between good and evil in the opening movement, doubt and remorse in the slow movement, exuberance in the scherzo, and ambition and heroism in the finale. He singled out the softly struck death-knell in the slow movement and compared the scherzo&rsquo;s comic fugue to Berlioz&rsquo;s parody in <em>The Damnation of Faust</em>.{' '}
-              <a
-                href="https://archive.org/details/contemporaryamer00hugh/page/242/mode/2up"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-baseline gap-1 font-semibold text-amber-900 hover:text-amber-950 underline decoration-amber-800/40 hover:decoration-amber-900 underline-offset-4 transition-colors"
-              >
-                <span>Read Hughes&rsquo;s full account</span>
-                <ExternalLink className="w-3.5 h-3.5 self-center shrink-0" />
-              </a>
-            </p>
-
-            <p>
-              The audience applauded after every movement, according to the account in <em>Laurel Winners</em> (pp. 62&ndash;63). Anton Seidl conducted the premiere at Chickering Hall in New York, and Hadley was called back several times at the end. The writer praised the symphony&rsquo;s &ldquo;heroic lines&rdquo; and Hadley&rsquo;s bold handling of its principal motifs.{' '}
-              <a
-                href="https://archive.org/details/laurelwinnerspor00unse/page/62/mode/2up"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-baseline gap-1 font-semibold text-amber-900 hover:text-amber-950 underline decoration-amber-800/40 hover:decoration-amber-900 underline-offset-4 transition-colors"
-              >
-                <span>Read the premiere account</span>
-                <ExternalLink className="w-3.5 h-3.5 self-center shrink-0" />
-              </a>
-            </p>
-
-            <p>
-              A later assessment in <em>The Art of Music</em> (vol. 4, p. 376) called <em>Youth and Life</em> characteristic of Hadley&rsquo;s &ldquo;buoyancy, the nervous energy, and the imaginative fertility.&rdquo;{' '}
-              <a
-                href="https://archive.org/details/artofmusiccompre04masouoft/page/376/mode/2up"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-baseline gap-1 font-semibold text-amber-900 hover:text-amber-950 underline decoration-amber-800/40 hover:decoration-amber-900 underline-offset-4 transition-colors"
-              >
-                <span>Read the survey</span>
-                <ExternalLink className="w-3.5 h-3.5 self-center shrink-0" />
-              </a>
-            </p>
           </div>
         </section>
 
