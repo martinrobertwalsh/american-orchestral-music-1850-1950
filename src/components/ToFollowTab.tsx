@@ -16,14 +16,14 @@ export interface ToFollowArticle {
 }
 
 export const TO_FOLLOW_ARTICLES: ToFollowArticle[] = [
-  {id:'kolar',name:'Victor Kolar',dates:'1888–1957',image:`${import.meta.env.BASE_URL}assets/aistudio/victor_kolar_portrait.webp`,quote:'“Americana — Opening”',notableWork:'Americana (Sample)',tags:['Victor Kolar','Americana']},
+  {id:'kolar',name:'Victor Kolar',dates:'1888–1957',image:`${import.meta.env.BASE_URL}assets/aistudio/victor_kolar_portrait.webp`,quote:'“Americana — Opening”',notableWork:'Americana (1912)',tags:['Victor Kolar','Americana']},
   {
     id: 'pietsch',
     name: 'Edna Frida Pietsch',
     dates: '1894–1982',
     image: `${import.meta.env.BASE_URL}assets/aistudio/pietsch_portrait.webp?v=1`,
-    quote: '“Symphony in A major — Opening of 1st movement”',
-    notableWork: 'Symphony in A major (Sample)',
+    quote: '',
+    notableWork: 'Symphony in A major',
     tags: [
       'Edna Frida Pietsch',
       'Symphony in A major',
@@ -38,8 +38,8 @@ export const TO_FOLLOW_ARTICLES: ToFollowArticle[] = [
     name: 'Adolph Martin Foerster',
     dates: '1854–1927',
     image: `${import.meta.env.BASE_URL}assets/aistudio/foerster_portrait.webp?v=1`,
-    quote: '“The Falconer — Opening”',
-    notableWork: 'The Falconer (Sample)',
+    quote: '',
+    notableWork: 'The Falconer, Op. 31 (by 1893)',
     tags: [
       'Adolph Martin Foerster',
       'Pittsburgh',
@@ -115,4 +115,5 @@ export const ToFollowTab: React.FC<ToFollowTabProps> = ({ initialArticleId = nul
     </div>
   );
 };
+
 
