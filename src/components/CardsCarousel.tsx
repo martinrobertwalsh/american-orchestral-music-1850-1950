@@ -276,7 +276,7 @@ export const CardsCarousel: React.FC<CardsCarouselProps> = ({
                         src={article.image}
                         alt={`${article.name} (${article.dates})`}
                         referrerPolicy="no-referrer"
-                        className={`w-full h-full object-cover object-top filter grayscale contrast-105 pointer-events-none ${article.id === 'foerster' ? 'scale-[1.35] origin-[50%_18%]' : ''} ${
+                        className={`w-full h-full object-cover object-top filter grayscale contrast-105 pointer-events-none ${article.id === 'foerster' ? 'scale-[1.65] origin-[50%_18%]' : ''} ${
                           onSelectCard ? 'group-hover/portrait:scale-103 transition-transform duration-500' : ''
                         }`}
                         draggable={false}
@@ -454,4 +454,5 @@ export const CardsCarousel: React.FC<CardsCarouselProps> = ({
     </div>
   );
 };
+
 
