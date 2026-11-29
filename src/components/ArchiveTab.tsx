@@ -116,7 +116,7 @@ export const ArchiveTab: React.FC<ArchiveTabProps> = ({ initialArticleId = null 
       {/* Header bar: Centred title on the page */}
       <div className="border-b border-stone-200/80 pb-4 text-center">
         <h2 className="font-serif text-2xl sm:text-3xl font-bold tracking-wide text-amber-900">
-          ARCHIVE <span className="font-normal text-stone-500 text-xl sm:text-2xl">– Complete works</span>
+          ARCHIVE <span className="font-normal text-stone-500 text-xl sm:text-2xl">– all complete works</span>
         </h2>
       </div>
 

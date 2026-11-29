@@ -241,7 +241,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                           : 'text-stone-500 group-hover:text-amber-800'
                       }`}
                     >
-                      – complete works
+                      – all complete works
                     </span>
                   </span>
                   <span
