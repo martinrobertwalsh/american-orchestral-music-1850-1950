@@ -1,0 +1,98 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-body: 'Source Serif 4', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+
+  *,
+  *::before,
+  *::after {
+    font-variant-numeric: no-slashed-zero !important;
+    font-feature-settings: "zero" 0 !important;
+  }
+}
+
+.font-serif {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-body {
+  font-family: 'Source Serif 4', Georgia, serif;
+}
+
+.font-sans {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+.font-mono {
+  font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, sans-serif !important;
+  font-variant-numeric: tabular-nums no-slashed-zero !important;
+  font-feature-settings: "tnum" 1, "zero" 0 !important;
+}
+
+.font-times,
+blockquote,
+blockquote p,
+blockquote q,
+q {
+  font-family: 'Times New Roman', Times, Baskerville, Georgia, serif !important;
+}
+
+/* Subtle archival parchment noise and antique rules */
+.archival-hairline {
+  border-color: rgba(120, 53, 15, 0.15);
+}
+
+/* Custom scrollbar for catalogs */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(120, 53, 15, 0.2);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(120, 53, 15, 0.35);
+}
+
+/* Smooth fade-in for all archival pop-ups */
+@keyframes popupOverlayFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes popupContentFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.fixed.inset-0.backdrop-blur-xs {
+  animation: popupOverlayFadeIn 220ms ease-out both;
+}
+
+.fixed.inset-0.backdrop-blur-xs > div {
+  animation: popupContentFadeIn 700ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fixed.inset-0.backdrop-blur-xs,
+  .fixed.inset-0.backdrop-blur-xs > div {
+    animation: none;
+  }
+}
