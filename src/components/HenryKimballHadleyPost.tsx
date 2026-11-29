@@ -35,7 +35,7 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
   const [activeImageModal, setActiveImageModal] = useState<string | null>(null);
   const [isProgrammeNoteOpen, setIsProgrammeNoteOpen] = useState<boolean>(false);
   const [activeSymphonyMovement, setActiveSymphonyMovement] = useState<number | null>(null);
-  const symphonyPlayer = useYouTubeWorkPlayer(HADLEY_SYMPHONY_YT_VIDEO_ID);
+  const symphonyPlayer = useYouTubeWorkPlayer(HADLEY_SYMPHONY_YT_VIDEO_ID, undefined, 4);
   const fantasiaPlayer = useYouTubeWorkPlayer(HADLEY_FANTASIA_YT_VIDEO_ID);
 
   const handleJumpToSymphonyMovement = (mov: SymphonyMovement) => {
@@ -416,4 +416,5 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
     </article>
   );
 };
+
 
