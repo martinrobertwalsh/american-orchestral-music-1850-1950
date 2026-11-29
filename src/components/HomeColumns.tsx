@@ -130,7 +130,7 @@ export const HomeColumns: React.FC<HomeColumnsProps> = ({
           </div>
         </button>
 
-        {/* 3. To Follow — whole column clickable */}
+        {/* 3. Samples — whole column clickable */}
         <button
           type="button"
           onClick={onOpenToFollow}
@@ -141,7 +141,7 @@ export const HomeColumns: React.FC<HomeColumnsProps> = ({
             <h2 className="font-serif text-xl sm:text-2xl font-bold text-stone-900 group-hover:text-amber-900 transition-colors tracking-tight">
               Samples{' '}
               <span className="font-normal text-stone-500 text-base sm:text-lg">
-                &ndash; for consideration
+                &ndash; for future completion
               </span>
             </h2>
             <span className="font-serif text-xs sm:text-sm font-semibold text-amber-900 group-hover:text-amber-950 no-underline transition-colors whitespace-nowrap shrink-0">

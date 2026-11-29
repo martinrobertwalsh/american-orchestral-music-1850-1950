@@ -274,7 +274,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                           : 'text-stone-500 group-hover:text-amber-800'
                       }`}
                     >
-                      &ndash; for consideration
+                      &ndash; for future completion
                     </span>
                   </span>
                   <span

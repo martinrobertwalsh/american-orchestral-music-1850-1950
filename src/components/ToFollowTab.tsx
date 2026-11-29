@@ -99,7 +99,7 @@ export const ToFollowTab: React.FC<ToFollowTabProps> = ({ initialArticleId = nul
       {/* Header bar: Centred title on the page */}
       <div className="border-b border-stone-200/80 pb-4 text-center">
         <h2 className="font-serif text-xl sm:text-2xl font-bold tracking-wide text-amber-900">
-          SAMPLES <span className="font-normal text-stone-500 text-lg sm:text-xl">&ndash; for consideration</span>
+          SAMPLES <span className="font-normal text-stone-500 text-lg sm:text-xl">&ndash; for future completion</span>
         </h2>
       </div>
 
