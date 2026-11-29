@@ -1,3 +1,4 @@
+import {VictorKolarPost} from './VictorKolarPost';
 import React, { useState, useEffect, useRef } from 'react';
 import { EdnaFridaPietschPost } from './EdnaFridaPietschPost';
 import { AdolphMartinFoersterPost } from './AdolphMartinFoersterPost';
@@ -15,6 +16,7 @@ export interface ToFollowArticle {
 }
 
 export const TO_FOLLOW_ARTICLES: ToFollowArticle[] = [
+  {id:'kolar',name:'Victor Kolar',dates:'1888–1957',image:`${import.meta.env.BASE_URL}assets/aistudio/victor_kolar_portrait.webp`,quote:'“Americana — Opening”',notableWork:'Americana (Sample)',tags:['Victor Kolar','Americana']},
   {
     id: 'pietsch',
     name: 'Edna Frida Pietsch',
@@ -84,6 +86,7 @@ export const ToFollowTab: React.FC<ToFollowTabProps> = ({ initialArticleId = nul
   };
 
   // Selected Article Views
+  if (selectedArticleId === 'kolar') return <VictorKolarPost onBack={handleBackToCarousel} />;
   if (selectedArticleId === 'pietsch') {
     return <EdnaFridaPietschPost onBack={handleBackToCarousel} />;
   }
@@ -112,3 +115,4 @@ export const ToFollowTab: React.FC<ToFollowTabProps> = ({ initialArticleId = nul
     </div>
   );
 };
+

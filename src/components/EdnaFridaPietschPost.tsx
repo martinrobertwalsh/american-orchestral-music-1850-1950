@@ -10,7 +10,7 @@ export interface EdnaFridaPietschPostProps {
   isFeatured?: boolean;
 }
 
-const PIETSCH_SYMPHONY_SAMPLE_YT_VIDEO_ID = 'e0nCuM0HycU';
+const PIETSCH_SYMPHONY_SAMPLE_YT_VIDEO_ID = 'wRZSXh4h2kg';
 
 export const EdnaFridaPietschPost: React.FC<EdnaFridaPietschPostProps> = ({
   onBack,
@@ -247,3 +247,4 @@ export const EdnaFridaPietschPost: React.FC<EdnaFridaPietschPostProps> = ({
     </article>
   );
 };
+

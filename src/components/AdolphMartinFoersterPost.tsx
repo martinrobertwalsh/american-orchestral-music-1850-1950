@@ -10,7 +10,7 @@ export interface AdolphMartinFoersterPostProps {
   isFeatured?: boolean;
 }
 
-const FOERSTER_FALCONER_SAMPLE_YT_VIDEO_ID = 'irjOWrncxfQ';
+const FOERSTER_FALCONER_SAMPLE_YT_VIDEO_ID = '2bVo371KThA';
 
 export const AdolphMartinFoersterPost: React.FC<AdolphMartinFoersterPostProps> = ({
   onBack,
@@ -247,3 +247,4 @@ export const AdolphMartinFoersterPost: React.FC<AdolphMartinFoersterPostProps> =
     </article>
   );
 };
+
