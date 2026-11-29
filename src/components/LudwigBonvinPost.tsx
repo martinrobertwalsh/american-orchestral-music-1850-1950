@@ -59,11 +59,8 @@ export const LudwigBonvinPost: React.FC<LudwigBonvinPostProps> = ({
         setActiveImageModal(null);
       }
     };
-    const previousOverflow = document.body.style.overflow;
-    document.body.style.overflow = 'hidden';
     window.addEventListener('keydown', handleKeyDown);
     return () => {
-      document.body.style.overflow = previousOverflow;
       window.removeEventListener('keydown', handleKeyDown);
     };
   }, [activeImageModal]);
@@ -286,3 +283,4 @@ export const LudwigBonvinPost: React.FC<LudwigBonvinPostProps> = ({
     </article>
   );
 };
+

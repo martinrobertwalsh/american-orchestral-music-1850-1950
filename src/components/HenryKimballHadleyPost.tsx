@@ -57,11 +57,8 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
         setIsProgrammeNoteOpen(false);
       }
     };
-    const previousOverflow = document.body.style.overflow;
-    document.body.style.overflow = 'hidden';
     window.addEventListener('keydown', handleKeyDown);
     return () => {
-      document.body.style.overflow = previousOverflow;
       window.removeEventListener('keydown', handleKeyDown);
     };
   }, [isProgrammeNoteOpen, activeImageModal]);
@@ -414,7 +411,7 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
                 </button>
               </div>
 
-              <div className="overflow-y-auto p-4 sm:p-6">
+              <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain p-4 sm:p-6">
                 <blockquote className="p-5 sm:p-7 bg-white border-l-4 border-amber-800 border-y border-r border-stone-200 rounded-r shadow-xs space-y-4 text-left">
                   <p className="font-serif italic text-base sm:text-lg text-stone-800 leading-relaxed">
                     &ldquo;This symphony, which is scored for the customary full orchestra, was begun in Italy and finished in October, 1897. It bears the dedication, &lsquo;To My Father.&rsquo; The first movement opens boldly with a theme given out by the trombones to which immediately succeeds a dark, menacing motive by the full orchestra, the first three notes of which, with other material, are afterwards used as the principal theme of the Finale. The two subjects are heard in imitation and in conjunction with varied instrumentation for some bars, when they are interrupted by the trombones sounding a fragment of the first Warning motive, and the Symphony soon passes to the first subject of the Allegro, full of happiness, vitality and ever-increasing energy. The Warning motive again appears as the second subject of the Allegro, and these two subjects constantly conflict through the movement, the composer designating them as the Good and the Evil motives. These motives are treated with every variety of orchestral and contrapuntal device, as if struggling with each other for supremacy, until a climax is reached and the character of the second theme (Warning motive) is changed by appearing for the first time in F major, instead of D minor. A heroic ending is at once indicated. A stretto follows victoriously, the Evil motive sounding (always in the trombones) in the major. The Good overcomes the Evil, and a brilliant Presto brings the movement to a close.
@@ -468,3 +465,4 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
     </article>
   );
 };
+
