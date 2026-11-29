@@ -23,7 +23,7 @@ export const TO_FOLLOW_ARTICLES: ToFollowArticle[] = [
     dates: '1894–1982',
     image: `${import.meta.env.BASE_URL}assets/aistudio/pietsch_portrait.webp?v=1`,
     quote: '',
-    notableWork: 'Symphony in A major',
+    notableWork: 'Symphony in A major (Undated)',
     tags: [
       'Edna Frida Pietsch',
       'Symphony in A major',
