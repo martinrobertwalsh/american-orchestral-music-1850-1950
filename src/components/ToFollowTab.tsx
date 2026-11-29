@@ -37,7 +37,7 @@ export const TO_FOLLOW_ARTICLES: ToFollowArticle[] = [
     id: 'foerster',
     name: 'Adolph Martin Foerster',
     dates: '1854–1927',
-    image: `${import.meta.env.BASE_URL}assets/aistudio/foerster_portrait.webp?v=1`,
+    image: `${import.meta.env.BASE_URL}assets/aistudio/foerster_portrait.webp?v=2`,
     quote: '',
     notableWork: 'The Falconer, Op. 31 (by 1893)',
     tags: [
@@ -115,5 +115,6 @@ export const ToFollowTab: React.FC<ToFollowTabProps> = ({ initialArticleId = nul
     </div>
   );
 };
+
 
 
