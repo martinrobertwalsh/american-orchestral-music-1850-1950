@@ -1,3 +1,4 @@
+import {FullRecordingCover} from './FullRecordingCover';
 import React, { useState, useEffect } from 'react';
 import {
   Play,
@@ -99,6 +100,7 @@ export const FramedYouTubePlayer: React.FC<FramedYouTubePlayerProps> = ({
               title={displayCurrent > 1 ? `Resume ${title}` : `Play ${title}`}
               aria-label={displayCurrent > 1 ? `Resume ${title}` : `Play ${title}`}
             >
+              {!aspectClassName.includes('square') ? <FullRecordingCover title={title}/> : <>
               <div className="relative w-full h-full transition-transform duration-300 group-hover:scale-[1.01]">
                 <img
                   src={thumbnailUrl}
@@ -126,7 +128,8 @@ export const FramedYouTubePlayer: React.FC<FramedYouTubePlayerProps> = ({
                 )}
               </div>
 
-              <div className="absolute inset-0 bg-stone-950/20 group-hover:bg-stone-950/30 transition-colors flex items-center justify-center">
+</>}
+              <div className={`absolute inset-0 transition-colors flex ${aspectClassName.includes('square') ? 'bg-stone-950/20 group-hover:bg-stone-950/30 items-center justify-center' : 'items-end justify-start p-[3%]'}`}>
                 <span className="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-[#2A2621]/90 group-hover:bg-[#765B37] border-2 border-[#FAF8F5]/90 text-[#FAF8F5] shadow-lg flex items-center justify-center transition-all duration-200 group-hover:scale-105">
                   {player.isBuffering ? (
                     <Loader2 className="w-6 h-6 animate-spin text-[#FAF8F5]" />
