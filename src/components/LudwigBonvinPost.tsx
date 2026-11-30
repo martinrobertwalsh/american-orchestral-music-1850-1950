@@ -17,8 +17,8 @@ interface SymphonyMovement {
 const BONVIN_SYMPHONY_MOVEMENTS: SymphonyMovement[] = [
   { num: 1, label: '1st mov', timeStr: '00:00', time: 0 },
   { num: 2, label: '2nd mov', timeStr: '07:35', time: 455 },
-  { num: 3, label: '3rd mov', timeStr: '14:35', time: 875 },
-  { num: 4, label: '4th mov', timeStr: '18:52', time: 1132 },
+  { num: 3, label: '3rd mov', timeStr: '14:41', time: 881 },
+  { num: 4, label: '4th mov', timeStr: '18:58', time: 1138 },
 ];
 
 interface LudwigBonvinPostProps {
