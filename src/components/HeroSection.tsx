@@ -1,4 +1,3 @@
-import {CountryFlag} from './CountryFlag';
 import React, { useEffect, useRef, useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import { ARCHIVE_ARTICLES } from './ArchiveTab';
@@ -65,7 +64,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
   return (
     <>
       <section id="site-hero" className="relative w-full aspect-[2170/350] bg-[#FAF8F5]">
-        <div className="absolute left-0 top-0 w-[15%] h-[85%]" style={{filter:'drop-shadow(3px 5px 4px rgba(35,25,15,.45))'}}><CountryFlag country="USA" background/></div>
+        <svg aria-label="USA flag" viewBox="0 0 2170 350" className="absolute inset-0 w-full h-full pointer-events-none" style={{filter:'drop-shadow(3px 5px 4px rgba(35,25,15,.4))'}}><defs><clipPath id="original-corner-flag"><path d="M9 9 H345 C337 18 320 10 310 18 C294 33 302 61 279 78 C260 94 243 95 226 119 C210 145 205 165 180 169 C155 175 143 161 126 179 C109 196 116 229 103 243 C86 261 57 270 36 280 C16 287 9 299 11 306 C14 316 29 322 33 313 L30 317 C13 329 9 315 9 305 Z"/></clipPath></defs><image href={import.meta.env.BASE_URL+'MS-banner-USA-ruffled.png'} width="2170" height="350" clipPath="url(#original-corner-flag)"/></svg>
         <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center gap-[0.65vw] text-center font-serif">
           <h1 className="text-[clamp(1rem,5vw,7rem)] font-bold leading-none text-[#171310]">
             Forgotten Composers
