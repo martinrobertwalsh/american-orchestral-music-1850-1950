@@ -16,9 +16,9 @@ interface SymphonyMovement {
 
 const WEIDIG_SYMPHONY_MOVEMENTS: SymphonyMovement[] = [
   { num: 1, label: '1st mov', timeStr: '00:00', time: 0 },
-  { num: 2, label: '2nd mov', timeStr: '07:40', time: 460 },
-  { num: 3, label: '3rd mov', timeStr: '16:15', time: 975 },
-  { num: 4, label: '4th mov', timeStr: '25:52', time: 1552 },
+  { num: 2, label: '2nd mov', timeStr: '07:35', time: 455 },
+  { num: 3, label: '3rd mov', timeStr: '16:11', time: 971 },
+  { num: 4, label: '4th mov', timeStr: '25:49', time: 1549 },
 ];
 
 interface AdolfWeidigPostProps {
