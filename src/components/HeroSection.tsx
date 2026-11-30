@@ -63,111 +63,43 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
 
   return (
     <>
-      {/* Symphony Hall, Boston Historic Hero Photo (1011:300 panoramic matching original Queen's Hall framing) */}
-      <section className="relative w-full aspect-[1011/300] min-h-[260px] max-h-[440px] flex items-center justify-center overflow-hidden bg-[#141210]">
-        {/* Background Symphony Hall Photo */}
-        <div className="absolute inset-0">
-          <img
-            src={`${import.meta.env.BASE_URL}assets/aistudio/symphony_hall_banner.webp?v=1`}
-            alt="Symphony Hall, Boston (1900) — Panoramic interior showing the balconies, concert organ, and full orchestra stage"
-            className="w-full h-full object-cover object-center filter brightness-105 contrast-105"
-            referrerPolicy="no-referrer"
-          />
-          {/* Subtle scrim to preserve text legibility without hiding the bright hall */}
-          <div className="absolute inset-0 bg-gradient-to-b from-stone-950/20 via-stone-950/10 to-stone-950/30" />
-        </div>
-
-        {/* Top-Left U.S.A. Flag */}
-        <div
-          className="absolute top-2.5 left-4 sm:top-4 sm:left-6 z-20 select-none"
-          title="United States of America"
-        >
-          <svg
-            viewBox="0 0 247 130"
-            className="w-11 sm:w-14 md:w-16 h-auto rounded-[2px] ring-1 ring-white/30 shadow-md block"
-            role="img"
-            aria-label="Flag of the United States of America"
-          >
-            <defs>
-              <polygon
-                id="banner-us-star"
-                points="0,-4 0.9,-1.24 3.8,-1.24 1.46,0.47 2.35,3.24 0,1.53 -2.35,3.24 -1.46,0.47 -3.8,-1.24 -0.9,-1.24"
-                fill="#FFFFFF"
-              />
-            </defs>
-            <rect width="247" height="130" fill="#B22234" />
-            <g fill="#FFFFFF">
-              <rect y="10" width="247" height="10" />
-              <rect y="30" width="247" height="10" />
-              <rect y="50" width="247" height="10" />
-              <rect y="70" width="247" height="10" />
-              <rect y="90" width="247" height="10" />
-              <rect y="110" width="247" height="10" />
-            </g>
-            <rect width="98.8" height="70" fill="#3C3B6E" />
-            <g>
-              {[0, 1, 2, 3, 4, 5, 6, 7, 8].map((row) => {
-                const isSixRow = row % 2 === 0;
-                const count = isSixRow ? 6 : 5;
-                const y = 7 * (row + 1);
-                return Array.from({ length: count }, (_, col) => {
-                  const x = (98.8 / 12) * ((isSixRow ? 1 : 2) + 2 * col);
-                  return (
-                    <use
-                      key={`${row}-${col}`}
-                      href="#banner-us-star"
-                      x={x}
-                      y={y}
-                    />
-                  );
-                });
-              })}
-            </g>
-          </svg>
-        </div>
-
-        {/* Top-Right Symphony Hall Lettering */}
-        <div className="absolute top-2.5 right-4 sm:top-4 sm:right-6 z-20 text-right select-none">
-          <span className="font-serif text-xs sm:text-sm md:text-base font-bold tracking-widest text-amber-200 uppercase block drop-shadow-md">
-            Symphony Hall
-          </span>
-          <span className="font-mono text-[10px] sm:text-xs text-stone-200 tracking-wider block drop-shadow-sm mt-0.5">
-            Boston · Opened 1900
-          </span>
-        </div>
-
-        {/* Centred Title & Subtitle directly over Symphony Hall */}
-        <div className="relative z-10 max-w-5xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-4 sm:py-6 text-center">
-          <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-white leading-[1.08] drop-shadow-2xl mb-2 sm:mb-3">
+      <section id="site-hero" className="relative w-full">
+        <img
+          src={`${import.meta.env.BASE_URL}MS-banner-USA.png`}
+          alt=""
+          width="2170"
+          height="350"
+          className="block h-auto w-full"
+          fetchPriority="high"
+        />
+        <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center gap-[0.65vw] text-center font-serif [background:radial-gradient(ellipse_at_center,rgba(248,230,201,0.96)_0%,rgba(248,230,201,0.86)_34%,transparent_70%)]">
+          <h1 className="text-[clamp(1rem,5vw,7rem)] font-bold leading-none text-[#171310]">
             Forgotten Composers
           </h1>
-
-          <h2 className="font-serif text-lg sm:text-2xl md:text-3xl lg:text-3xl text-amber-300 font-normal italic tracking-wide drop-shadow-lg">
-            Orchestral Music in the U.S.A. 1850–1950
-          </h2>
-
-          {/* Arrival Notification Popup just under the subtitle */}
-          {showArrivalPopup && (
-            <div className="relative w-full">
-              <div
-                className={`absolute inset-x-0 top-3 sm:top-4 z-30 flex justify-center px-4 transition-all duration-[3000ms] ease-out ${
-                  isArrivalFading ? 'opacity-0 scale-98 pointer-events-none' : 'opacity-100 scale-100'
-                }`}
-                role="status"
-                aria-live="polite"
-              >
-                <div
-                  onClick={onDismissArrival}
-                  className="bg-[#FAF8F5]/95 border-2 border-amber-900/75 rounded-lg px-5 py-2.5 sm:px-8 sm:py-3.5 shadow-2xl text-center max-w-md cursor-pointer"
-                >
-                  <p className="font-serif text-sm sm:text-lg font-bold tracking-widest uppercase text-amber-900">
-                    NEW ADDITIONS TO THE ARCHIVE
-                  </p>
-                </div>
-              </div>
-            </div>
-          )}
+          <p className="text-[clamp(0.65rem,2.6vw,3.5rem)] leading-none italic text-[#4C2919]">
+            Orchestral Music in the <strong>U.S.A.</strong> 1850–1950
+          </p>
         </div>
+        {showArrivalPopup && (
+          <div
+            className={`pointer-events-none absolute inset-x-0 top-[calc(100%+3.5rem)] z-[60] flex justify-center px-4 transition-all duration-[3000ms] ease-out ${
+              isArrivalFading ? 'opacity-0 scale-98' : 'opacity-100 scale-100'
+            }`}
+            role="status"
+            aria-live="polite"
+          >
+            <div
+              onClick={onDismissArrival}
+              className={`bg-[#FAF8F5]/95 border-2 border-amber-900/75 rounded-lg px-5 py-2.5 sm:px-8 sm:py-3.5 shadow-2xl text-center max-w-md cursor-pointer ${
+                isArrivalFading ? '' : 'pointer-events-auto'
+              }`}
+            >
+              <p className="font-serif text-sm sm:text-lg font-bold tracking-widest uppercase text-amber-900">
+                NEW ADDITIONS TO THE ARCHIVE
+              </p>
+            </div>
+          </div>
+        )}
       </section>
 
       {/* Buttons Directly Under Image: HOME · MENU (WELCOME, ARCHIVE, FORTHCOMING, CONTACT) - Sticky at top of page while scrolling */}
