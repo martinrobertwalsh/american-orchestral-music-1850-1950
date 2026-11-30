@@ -64,12 +64,12 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
   return (
     <>
       <section id="site-hero" className="relative w-full aspect-[2170/350] min-h-[6.5rem] sm:min-h-0 bg-[#FAF8F5]">
-        <img src={import.meta.env.BASE_URL+'header-flag.webp'} alt="U.S.A. flag" width="450" height="300" className="absolute left-[0.7%] top-[4.3%] w-[22.22%] h-auto max-h-[91.8%] object-contain object-left-top pointer-events-none" style={{filter:'drop-shadow(4px 5px 4px rgba(35,25,15,.22))'}}/>
+        <svg aria-label="USA flag" viewBox="0 0 2170 350" className="absolute inset-0 w-full h-full pointer-events-none" style={{filter:'drop-shadow(3px 5px 4px rgba(35,25,15,.4))',transform:'scale(1.08)',transformOrigin:'top left'}}><defs><clipPath id="original-corner-flag"><path d="M9 9 H345 C337 18 320 10 310 18 C294 33 302 61 279 78 C260 94 243 95 226 119 C210 145 205 165 180 169 C155 175 143 161 126 179 C109 196 116 229 103 243 C86 261 57 270 36 280 C16 287 9 299 11 306 C14 316 29 322 33 313 L30 317 C13 329 9 315 9 305 Z"/></clipPath></defs><image href={import.meta.env.BASE_URL+'corner-flag.webp'} width="360" height="350" clipPath="url(#original-corner-flag)"/></svg>
         <div className="pointer-events-none absolute inset-y-0 left-[24.3%] right-[0.7%] text-center" style={{fontFamily:'Georgia,serif'}}>
-          <h1 className="absolute inset-x-0 top-[22.4%] h-[38.8%] flex items-center justify-center text-[clamp(1rem,4.72vw,7rem)] font-bold leading-none text-[#171310] whitespace-nowrap">
+          <h1 className="absolute inset-x-0 top-[18.4%] h-[38.8%] flex items-center justify-center text-[clamp(1rem,4.72vw,7rem)] font-bold leading-none text-[#171310] whitespace-nowrap">
             Forgotten Composers
           </h1>
-          <p className="absolute inset-x-0 top-[68.1%] h-[24.6%] flex items-center justify-center text-[clamp(0.65rem,2.64vw,3.5rem)] leading-none italic text-[#4C2919]">
+          <p className="absolute inset-x-0 top-[64.1%] h-[24.6%] flex items-center justify-center text-[clamp(0.65rem,2.64vw,3.5rem)] leading-none italic text-[#4C2919]">
             Orchestral Music in the U.S.A. 1850–1950
           </p>
         </div>
