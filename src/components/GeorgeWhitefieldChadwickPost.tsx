@@ -15,9 +15,9 @@ interface SymphonyMovement {
 }
 
 const CHADWICK_SYMPHONY_MOVEMENTS: SymphonyMovement[] = [
-  { num: 1, label: '1st mov', timeStr: '00:00', time: 0 },
-  { num: 2, label: '2nd mov', timeStr: '14:22', time: 862 },
-  { num: 3, label: '3rd mov', timeStr: '21:00', time: 1260 },
+  { num: 1, label: '1st mov', timeStr: '00:13', time: 13 },
+  { num: 2, label: '2nd mov', timeStr: '14:23', time: 863 },
+  { num: 3, label: '3rd mov', timeStr: '21:02', time: 1262 },
   { num: 4, label: '4th mov', timeStr: '30:24', time: 1824 },
 ];
 
