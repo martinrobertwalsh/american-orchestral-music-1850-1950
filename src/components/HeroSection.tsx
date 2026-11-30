@@ -105,12 +105,13 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
       {/* Buttons Directly Under Image: HOME · MENU (WELCOME, ARCHIVE, FORTHCOMING, CONTACT) - Sticky at top of page while scrolling */}
       <nav className="w-full bg-[#FAF8F5]/95 backdrop-blur-md border-y border-stone-300 py-2 sm:py-2.5 px-4 sticky top-0 z-50 shadow-md">
         <div className="relative max-w-4xl mx-auto flex items-center justify-center gap-2 sm:gap-5">
-          <button
+          <a href="https://martinrobertwalsh.github.io/orchestral-music-1850-1950/" className="min-h-[32px] w-[6.5rem] sm:w-[7rem] px-1 py-1 rounded font-serif text-xs sm:text-sm leading-tight font-bold tracking-wider uppercase transition-colors cursor-pointer inline-flex items-center justify-center whitespace-nowrap bg-white text-stone-700 hover:text-amber-800 border border-stone-300 shadow-[0_6px_14px_-2px_rgba(28,25,23,0.26)] focus-visible:outline-2 focus-visible:outline-amber-800">MAIN INDEX</a>
+        <button
             onClick={() => {
               setIsMenuOpen(false);
               onTabChange('home');
             }}
-            className={`min-h-[32px] px-3 sm:px-8 py-1 rounded font-serif text-sm sm:text-base leading-tight font-bold tracking-widest uppercase transition-all cursor-pointer ${
+            className={`min-h-[32px] w-[6.5rem] sm:w-[7rem] px-1 py-1 rounded font-serif text-xs sm:text-sm leading-tight font-bold tracking-wider uppercase transition-all cursor-pointer ${
               activeTab === 'home'
                 ? 'bg-stone-900 text-stone-50 hover:text-amber-300 shadow-[0_7px_16px_-2px_rgba(28,25,23,0.52),0_3px_8px_-1px_rgba(28,25,23,0.34)] border border-stone-900 ring-1 ring-stone-900/30'
                 : 'bg-white text-stone-700 hover:text-amber-800 border border-stone-300 shadow-[0_6px_14px_-2px_rgba(28,25,23,0.40),0_3px_6px_-1px_rgba(28,25,23,0.26)] hover:shadow-[0_8px_18px_-2px_rgba(28,25,23,0.48),0_4px_8px_-1px_rgba(28,25,23,0.32)]'
@@ -118,7 +119,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
           >
             HOME
           </button>
-          <a href="https://martinrobertwalsh.github.io/orchestral-music-1850-1950/" className="min-h-[32px] px-3 sm:px-8 py-1 rounded font-serif text-sm sm:text-base leading-tight font-bold tracking-widest uppercase transition-colors cursor-pointer inline-flex items-center whitespace-nowrap bg-white text-stone-700 hover:text-amber-800 border border-stone-300 shadow-[0_6px_14px_-2px_rgba(28,25,23,0.26)] focus-visible:outline-2 focus-visible:outline-amber-800">MAIN INDEX</a>
+          
 
 
           <div ref={menuRef}>
@@ -127,7 +128,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
               onClick={() => setIsMenuOpen((open) => !open)}
               aria-expanded={isMenuOpen}
               aria-haspopup="menu"
-              className={`min-h-[32px] px-3 sm:px-8 py-1 rounded font-serif text-sm sm:text-base leading-tight font-bold tracking-widest uppercase transition-all cursor-pointer inline-flex items-center gap-2 ${
+              className={`min-h-[32px] w-[6.5rem] sm:w-[7rem] px-1 py-1 rounded font-serif text-xs sm:text-sm leading-tight font-bold tracking-wider uppercase transition-all cursor-pointer inline-flex items-center justify-center gap-2 ${
                 isMenuOpen || isMenuTabActive
                   ? 'bg-stone-900 text-stone-50 hover:text-amber-300 shadow-[0_7px_16px_-2px_rgba(28,25,23,0.52),0_3px_8px_-1px_rgba(28,25,23,0.34)] border border-stone-900 ring-1 ring-stone-900/30'
                   : 'bg-white text-stone-700 hover:text-amber-800 border border-stone-300 shadow-[0_6px_14px_-2px_rgba(28,25,23,0.40),0_3px_6px_-1px_rgba(28,25,23,0.26)] hover:shadow-[0_8px_18px_-2px_rgba(28,25,23,0.48),0_4px_8px_-1px_rgba(28,25,23,0.32)]'
