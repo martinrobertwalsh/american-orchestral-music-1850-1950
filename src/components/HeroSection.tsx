@@ -1,3 +1,4 @@
+import {CountryFlag} from './CountryFlag';
 import React, { useEffect, useRef, useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import { ARCHIVE_ARTICLES } from './ArchiveTab';
@@ -64,15 +65,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
   return (
     <>
       <section id="site-hero" className="relative w-full aspect-[2170/350] bg-[#FAF8F5]">
-        <img
-          src={`${import.meta.env.BASE_URL}MS-banner-USA-ruffled.png`}
-          alt=""
-          width="2170"
-          height="350"
-          className="absolute inset-0 block h-full w-full"
-          style={{clipPath:'polygon(0 0, 15% 0, 0 100%)'}}
-          fetchPriority="high"
-        />
+        <div className="absolute left-0 top-0 w-[15%] h-[85%]" style={{filter:'drop-shadow(3px 5px 4px rgba(35,25,15,.45))'}}><CountryFlag country="USA" background/></div>
         <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center gap-[0.65vw] text-center font-serif">
           <h1 className="text-[clamp(1rem,5vw,7rem)] font-bold leading-none text-[#171310]">
             Forgotten Composers
