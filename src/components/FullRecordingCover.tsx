@@ -1,6 +1,7 @@
 import React,{useEffect,useRef,useState} from 'react';
+const samplePortraits:Record<string,string>={"Victor Kolar":"assets/aistudio/victor_kolar_portrait.webp","Edna Frida Pietsch":"assets/aistudio/pietsch_portrait.webp?v=1","Adolph Martin Foerster":"assets/aistudio/foerster_portrait.webp?v=2"};
 interface CoverDetails{composerName?:string;dates?:string;portraitSrc?:string;workTitle?:string;workSubtitle?:string;}
-export function FullRecordingCover({title,details}:{title:string;details?:CoverDetails}){
+export function FullRecordingCover({title,details,sample=false}:{title:string;details?:CoverDetails;sample?:boolean}){
  const root=useRef<HTMLDivElement>(null);
  const [discovered,setDiscovered]=useState<CoverDetails>({});
  useEffect(()=>{
@@ -10,8 +11,8 @@ export function FullRecordingCover({title,details}:{title:string;details?:CoverD
   const name=heading.replace(/\s*\(?[12]\d{3}\s*[–—-]\s*[12]\d{3}\)?/,'').trim();
   const parts=title.split(/\s+[—–-]\s+/);
   const portrait=article?.querySelector<HTMLImageElement>('figure img');
-  setDiscovered({composerName:name||parts[0],dates:dateMatch?.[1]||'',portraitSrc:portrait?.src,workTitle:parts.length>1?parts.slice(1).join(' — '):title});
- },[title]);
+  setDiscovered({composerName:name||parts[0],dates:dateMatch?.[1]||'',portraitSrc:portrait?.src||(samplePortraits[name]?import.meta.env.BASE_URL+samplePortraits[name]:undefined),workTitle:sample?(article?.querySelector('h2')?.textContent?.trim()||parts.slice(1).join(' — ')):(parts.length>1?parts.slice(1).join(' — '):title)});
+ },[title,sample]);
  const cover={...discovered,...details};
  const work=[cover.workTitle,cover.workSubtitle].filter(Boolean).join(' — ');
  const workSize=work.length>85?'3.8cqw':work.length>55?'4.5cqw':'5.8cqw';
@@ -22,5 +23,5 @@ export function FullRecordingCover({title,details}:{title:string;details?:CoverD
  <div style={{fontSize:'5.6cqw',lineHeight:1.08}}>{cover.composerName}</div>
  {cover.dates&&<div style={{fontSize:'3.7cqw',lineHeight:1.15,marginTop:'1.4cqw'}}>{cover.dates}</div>}
  <div style={{fontSize:workSize,lineHeight:1.15,marginTop:'2.4cqw'}}>{work}</div>
- </div></div>;
+ </div>{sample&&<div className="absolute bottom-[9%] left-[39%] w-[55%] text-center" style={{fontFamily:'Georgia,serif',fontSize:'3.7cqw',fontWeight:700,letterSpacing:'0.08em'}}>SAMPLE ONLY</div>}</div>;
 }
