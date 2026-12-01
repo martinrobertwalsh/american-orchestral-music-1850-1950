@@ -1,3 +1,4 @@
+import {PageLoadBoundary} from './components/PageLoadBoundary';
 import {CollectionBrowser} from './components/CollectionBrowser';
 import React, { useState, useEffect, useRef } from 'react';
 import { HeroSection } from './components/HeroSection';
@@ -134,7 +135,7 @@ export default function App() {
       />
 
       {/* Main Tab Views */}
-      <main className="flex-1"><React.Suspense fallback={<div role="status" className="px-6 py-10 font-serif text-stone-600">Loading…</div>}>
+      <main className="flex-1"><PageLoadBoundary key={activeTab}><React.Suspense fallback={<div role="status" className="px-6 py-10 font-serif text-stone-600">Loading…</div>}>
 {(activeTab==='home'||activeTab==='archive'||activeTab==='to-follow')&&<CollectionBrowser collection={collection} resetKey={collectionReset} onChange={handleTabChange}/>}
         {/* WELCOME TAB: Curator's Welcome & Historical Context */}
         {activeTab === 'welcome' && (
@@ -305,7 +306,7 @@ export default function App() {
             </div>
           </div>
         )}
-      </React.Suspense></main>
+      </React.Suspense></PageLoadBoundary></main>
 
       {/* Welcome Modal Popup */}
       <WelcomeModal
