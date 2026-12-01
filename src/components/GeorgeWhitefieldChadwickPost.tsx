@@ -68,14 +68,7 @@ export const GeorgeWhitefieldChadwickPost: React.FC<GeorgeWhitefieldChadwickPost
 
         {onBack && !isFeatured && (
           <div className="mb-6">
-            <button
-              type="button"
-              onClick={onBack}
-              className="inline-flex items-center gap-2 px-4 py-2 bg-white hover:bg-stone-100 text-stone-800 border border-stone-300 rounded font-serif text-sm font-semibold transition-colors cursor-pointer shadow-2xs group"
-            >
-              <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1 text-amber-900" />
-              <span>Back to Archive Cards</span>
-            </button>
+            
           </div>
         )}
 
@@ -220,16 +213,7 @@ export const GeorgeWhitefieldChadwickPost: React.FC<GeorgeWhitefieldChadwickPost
             <ArrowUp className="w-4 h-4 text-amber-900" />
             <span>Return to top of George Whitefield Chadwick post</span>
           </button>
-          {onBack && (
-            <button
-              type="button"
-              onClick={onBack}
-              className="inline-flex items-center gap-2 px-5 py-2.5 bg-stone-900 hover:bg-stone-800 text-stone-100 rounded-lg font-serif text-sm font-semibold shadow-2xs transition-all cursor-pointer"
-            >
-              <ArrowLeft className="w-4 h-4 text-amber-300" />
-              <span>{isFeatured ? 'Back to Home' : 'Back to Archive Cards'}</span>
-            </button>
-          )}
+          
         </div>
 
         {/* Image Enlarge Modal */}

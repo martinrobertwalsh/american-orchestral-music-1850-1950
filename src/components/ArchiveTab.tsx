@@ -121,7 +121,7 @@ export const ArchiveTab: React.FC<ArchiveTabProps> = ({ initialArticleId = null 
         cards={archiveCards}
         centerControls={true}
         showAlphaIndex={true}
-        alphaIndexTitle="Archive Composers (A–Z)"
+        alphaIndexTitle="Full Works Composers (A–Z)"
         onSelectCard={(id) => {
           setSelectedArticleId(id);
           window.scrollTo({ top: 380, behavior: 'smooth' });
