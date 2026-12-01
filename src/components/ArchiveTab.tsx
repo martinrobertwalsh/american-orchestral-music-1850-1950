@@ -1,8 +1,8 @@
-import {HenryKimballHadleyPost} from './HenryKimballHadleyPost';
+const HenryKimballHadleyPost=React.lazy(()=>import('./HenryKimballHadleyPost').then(module=>({default:module.HenryKimballHadleyPost})));
 import React, { useState, useEffect, useRef } from 'react';
-import { GeorgeWhitefieldChadwickPost } from './GeorgeWhitefieldChadwickPost';
-import { AdolfWeidigPost } from './AdolfWeidigPost';
-import { LudwigBonvinPost } from './LudwigBonvinPost';
+const GeorgeWhitefieldChadwickPost=React.lazy(()=>import('./GeorgeWhitefieldChadwickPost').then(module=>({default:module.GeorgeWhitefieldChadwickPost})));
+const AdolfWeidigPost=React.lazy(()=>import('./AdolfWeidigPost').then(module=>({default:module.AdolfWeidigPost})));
+const LudwigBonvinPost=React.lazy(()=>import('./LudwigBonvinPost').then(module=>({default:module.LudwigBonvinPost})));
 import { CardsCarousel, CarouselCard } from './CardsCarousel';
 import { trackPage } from '../lib/analytics';
 
