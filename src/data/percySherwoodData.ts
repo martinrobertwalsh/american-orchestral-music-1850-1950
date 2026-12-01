@@ -42,6 +42,6 @@ export const PERCY_SHERWOOD_ORCHESTRAL_WORKS: PercySherwoodWork[] = [
 
 export const PERCY_SHERWOOD_CHAMBER_AND_OTHER_SCORES = [
   { title: 'Requiem (Mendelssohn State Prize, 1889)', genre: 'Choral & Orchestra' },
-  { title: 'Suite for Clarinet and Piano, Op. 19', genre: 'Chamber' },
+  { title: 'Suite for Clarinet and Piano', genre: 'Chamber' },
   { title: 'Sonatas for Violin & Piano and Violoncello & Piano', genre: 'Chamber' }
 ];

@@ -148,7 +148,7 @@ export const AdolfWeidigPost: React.FC<AdolfWeidigPostProps> = ({
           </p>
 
           <p>
-            His Symphony in E-flat major (1890) dates from his European years, preceding his move to America. Later orchestral works include the symphonic fantasy <em>Semiramis</em>, Op. 33, <em>Three Episodes</em>, Op. 38, and a <em>Symphonic Suite</em>. He also composed chamber music, songs and choral works. Weidig died in Hinsdale, Illinois, on 23 September 1931, aged sixty-three.
+            His Symphony in E-flat major (1890) dates from his European years, preceding his move to America. Later orchestral works include the symphonic fantasy <em>Semiramis</em>, <em>Three Episodes</em>, and a <em>Symphonic Suite</em>. He also composed chamber music, songs and choral works. Weidig died in Hinsdale, Illinois, on 23 September 1931, aged sixty-three.
           </p>
         </div>
 

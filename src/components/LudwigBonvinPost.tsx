@@ -141,7 +141,7 @@ export const LudwigBonvinPost: React.FC<LudwigBonvinPostProps> = ({
                   className="w-full flex items-center justify-between gap-2 px-3 py-2 bg-[#FAF8F5] hover:bg-amber-50/70 border border-stone-300 hover:border-amber-800/60 rounded-md text-left transition-colors cursor-pointer group"
                 >
                   <div className="min-w-0 font-serif text-sm sm:text-base font-bold text-stone-900 group-hover:text-amber-950 leading-snug">
-                    Symphony in G minor, Op. 67 (1902)
+                    Symphony in G minor (1902)
                   </div>
                   <Volume2 className="w-4 h-4 text-amber-900 shrink-0 transition-transform group-hover:scale-110" />
                 </button>
@@ -165,19 +165,19 @@ export const LudwigBonvinPost: React.FC<LudwigBonvinPostProps> = ({
           </p>
         </div>
 
-        {/* Work Page — Symphony in G minor, Op. 67 (1902) */}
+        {/* Work Page — Symphony in G minor (1902) */}
         <section
           id="bonvin-symphony-gminor"
           className="mt-14 pt-8 border-t-2 border-stone-300/70 scroll-mt-20"
         >
           <div className="text-center mb-8 pb-6 border-b border-stone-200">
             <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-stone-900 mb-6">
-              Symphony in G minor, Op. 67 (1902)
+              Symphony in G minor (1902)
             </h2>
 
             <div className="font-serif text-stone-800 text-lg sm:text-xl leading-relaxed space-y-6 text-left mb-8">
               <p>
-                His Symphony in G minor, Op. 67, published by Breitkopf &amp; H&auml;rtel in 1902, is a substantial example of his secular orchestral writing. It follows the traditional four-movement plan: an opening <em>Allegro non troppo</em>, a <em>Largo espressivo</em>, a lively <em>Scherzo</em> and an <em>Allegro risoluto</em> finale. The slow movement had previously appeared separately as <em>Erinnerungen&mdash;Reminiscences</em>, Op. 31.
+                His Symphony in G minor, published by Breitkopf &amp; H&auml;rtel in 1902, is a substantial example of his secular orchestral writing. It follows the traditional four-movement plan: an opening <em>Allegro non troppo</em>, a <em>Largo espressivo</em>, a lively <em>Scherzo</em> and an <em>Allegro risoluto</em> finale. The slow movement had previously appeared separately as <em>Erinnerungen&mdash;Reminiscences</em>.
               </p>
             </div>
 
@@ -185,10 +185,10 @@ export const LudwigBonvinPost: React.FC<LudwigBonvinPostProps> = ({
             <FramedYouTubePlayer
               player={symphonyPlayer}
               iframeId="bonvin-symphony-gminor-youtube-player"
-              title="Ludwig Bonvin - Symphony in G minor, Op. 67 (1902)"
+              title="Ludwig Bonvin - Symphony in G minor (1902)"
               caption={
                 <>
-                  Ludwig Bonvin — <em>Symphony in G minor, Op. 67</em> (1902)
+                  Ludwig Bonvin — <em>Symphony in G minor</em> (1902)
                 </>
               }
             />
@@ -218,12 +218,12 @@ export const LudwigBonvinPost: React.FC<LudwigBonvinPostProps> = ({
           <div className="mt-6 flex flex-wrap items-center justify-center gap-4">
             <ScoreSnippetTrigger
               src={scoreSnippetSrc}
-              alt="Ludwig Bonvin, Symphony in G minor, Op. 67 (1902) — score excerpt (Largo espressivo)"
+              alt="Ludwig Bonvin, Symphony in G minor (1902) — score excerpt (Largo espressivo)"
               buttonLabel="SCORE SNIPPET"
               modalTitle="Score excerpt"
               modalSubtitle={
                 <>
-                  <em>Symphony in G minor, Op. 67</em> (1902) &mdash; Largo espressivo
+                  <em>Symphony in G minor</em> (1902) &mdash; Largo espressivo
                 </>
               }
             />

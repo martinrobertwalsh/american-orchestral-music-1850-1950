@@ -128,7 +128,7 @@ export const GeorgeWhitefieldChadwickPost: React.FC<GeorgeWhitefieldChadwickPost
                   className="w-full flex items-center justify-between gap-2 px-3 py-2 bg-[#FAF8F5] hover:bg-amber-50/70 border border-stone-300 hover:border-amber-800/60 rounded-md text-left transition-colors cursor-pointer group"
                 >
                   <div className="min-w-0 font-serif text-sm sm:text-base font-bold text-stone-900 group-hover:text-amber-950 leading-snug">
-                    Symphony No. 1 in C major, Op. 5
+                    Symphony No. 1 in C major
                   </div>
                   <Volume2 className="w-4 h-4 text-amber-900 shrink-0 transition-transform group-hover:scale-110" />
                 </button>
@@ -148,14 +148,14 @@ export const GeorgeWhitefieldChadwickPost: React.FC<GeorgeWhitefieldChadwickPost
           </p>
         </div>
 
-        {/* Work Page — Symphony No. 1 in C major, Op. 5 */}
+        {/* Work Page — Symphony No. 1 in C major */}
         <section
           id="chadwick-symphony-1"
           className="mt-14 pt-8 border-t-2 border-stone-300/70 scroll-mt-20"
         >
           <div className="text-center mb-8 pb-6 border-b border-stone-200">
             <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-stone-900 mb-6">
-              Symphony No. 1 in C major, Op. 5
+              Symphony No. 1 in C major
             </h2>
 
             <div className="font-serif text-stone-800 text-lg sm:text-xl leading-relaxed space-y-6 text-left mb-8">
@@ -168,10 +168,10 @@ export const GeorgeWhitefieldChadwickPost: React.FC<GeorgeWhitefieldChadwickPost
             <FramedYouTubePlayer
               player={symphonyPlayer}
               iframeId="chadwick-symphony-1-youtube-player"
-              title="George Whitefield Chadwick - Symphony No. 1 in C major, Op. 5"
+              title="George Whitefield Chadwick - Symphony No. 1 in C major"
               caption={
                 <>
-                  George Whitefield Chadwick — <em>Symphony No. 1 in C major, Op. 5</em> (1882)
+                  George Whitefield Chadwick — <em>Symphony No. 1 in C major</em> (1882)
                 </>
               }
             />
@@ -202,10 +202,10 @@ export const GeorgeWhitefieldChadwickPost: React.FC<GeorgeWhitefieldChadwickPost
           <div className="mt-6 flex flex-wrap items-center justify-center gap-4">
             <ScoreSnippetTrigger
               src={symphonyCoverSrc}
-              alt="George Whitefield Chadwick, Symphony No. 1 in C major, Op. 5 — manuscript score excerpt"
+              alt="George Whitefield Chadwick, Symphony No. 1 in C major — manuscript score excerpt"
               buttonLabel="SCORE SNIPPET"
               modalTitle="Manuscript score excerpt"
-              modalSubtitle="Symphony No. 1 in C major, Op. 5"
+              modalSubtitle="Symphony No. 1 in C major"
             />
           </div>
         </section>

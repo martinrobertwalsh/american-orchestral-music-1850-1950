@@ -148,7 +148,7 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
                     className="w-full flex items-center justify-between gap-2 px-3 py-2 bg-[#FAF8F5] hover:bg-amber-50/70 border border-stone-300 hover:border-amber-800/60 rounded-md text-left transition-colors cursor-pointer group"
                   >
                     <div className="min-w-0 font-serif text-sm sm:text-base font-bold text-stone-900 group-hover:text-amber-950 leading-snug">
-                      Symphony No. 1 in D minor, Op. 25, &ldquo;Youth and Life&rdquo;
+                      Symphony No. 1 in D minor, &ldquo;Youth and Life&rdquo;
                     </div>
                     <Volume2 className="w-4 h-4 text-amber-900 shrink-0 transition-transform group-hover:scale-110" />
                   </button>
@@ -159,7 +159,7 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
                     className="w-full flex items-center justify-between gap-2 px-3 py-2 bg-[#FAF8F5] hover:bg-amber-50/70 border border-stone-300 hover:border-amber-800/60 rounded-md text-left transition-colors cursor-pointer group"
                   >
                     <div className="min-w-0 font-serif text-sm sm:text-base font-bold text-stone-900 group-hover:text-amber-950 leading-snug">
-                      Symphonic Fantasia in E-flat major, Op. 46
+                      Symphonic Fantasia in E-flat major
                     </div>
                     <Volume2 className="w-4 h-4 text-amber-900 shrink-0 transition-transform group-hover:scale-110" />
                   </button>
@@ -184,14 +184,14 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
           </p>
         </div>
 
-        {/* Work Page 1 — Symphony No. 1 in D minor, Op. 25, "Youth and Life" */}
+        {/* Work Page 1 — Symphony No. 1 in D minor, "Youth and Life" */}
         <section
           id="hadley-symphony-1"
           className="mt-14 pt-8 border-t-2 border-stone-300/70 scroll-mt-20"
         >
           <div className="text-center mb-8 pb-6 border-b border-stone-200">
             <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-stone-900 mb-6">
-              Symphony No. 1 in D minor, Op. 25, <em>Youth and Life</em>
+              Symphony No. 1 in D minor, <em>Youth and Life</em>
             </h2>
 
             <div className="font-serif text-stone-800 text-lg sm:text-xl leading-relaxed space-y-6 text-left mb-8">
@@ -204,10 +204,10 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
             <FramedYouTubePlayer
               player={symphonyPlayer}
               iframeId="hadley-symphony-1-youtube-player"
-              title="Henry Kimball Hadley - Symphony No. 1 in D minor, Op. 25, Youth and Life"
+              title="Henry Kimball Hadley - Symphony No. 1 in D minor, Youth and Life"
               caption={
                 <>
-                  Henry Kimball Hadley — <em>Symphony No. 1 in D minor, Op. 25, Youth and Life</em> (1897)
+                  Henry Kimball Hadley — <em>Symphony No. 1 in D minor, Youth and Life</em> (1897)
                 </>
               }
             />
@@ -260,19 +260,19 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
           </div>
         </section>
 
-        {/* Work Page 2 — Symphonic Fantasia in E-flat major, Op. 46 */}
+        {/* Work Page 2 — Symphonic Fantasia in E-flat major */}
         <section
           id="hadley-symphonic-fantasia"
           className="mt-12 pt-8 border-t-2 border-stone-300/70 scroll-mt-20"
         >
           <div className="text-center mb-8 pb-6 border-b border-stone-200">
             <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-stone-900 mb-6">
-              Symphonic Fantasia in E-flat major, Op. 46
+              Symphonic Fantasia in E-flat major
             </h2>
 
             <div className="font-serif text-stone-800 text-lg sm:text-xl leading-relaxed space-y-6 text-left mb-8">
               <p>
-                Henry Kimball Hadley&rsquo;s <em>Symphonic Fantasia</em> in E-flat major, Op. 46, composed in 1904, belongs to the period between his early symphonies and his growing international career as a conductor. Published by G. Schirmer in 1907, it was dedicated to the conductor Léon Jehin.
+                Henry Kimball Hadley&rsquo;s <em>Symphonic Fantasia</em> in E-flat major, composed in 1904, belongs to the period between his early symphonies and his growing international career as a conductor. Published by G. Schirmer in 1907, it was dedicated to the conductor Léon Jehin.
               </p>
               <p>
                 The work draws on a substantial Romantic orchestra, including expanded woodwind, four horns, four trumpets, trombones, tuba, percussion and harp alongside the strings. These resources illustrate the scale of Hadley&rsquo;s orchestral ambitions beyond the symphony. The title <em>Fantasia</em> suggests freedom of musical development, although it should not be taken as evidence of a particular story or literary programme.
@@ -283,10 +283,10 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
             <FramedYouTubePlayer
               player={fantasiaPlayer}
               iframeId="hadley-symphonic-fantasia-youtube-player"
-              title="Henry Kimball Hadley - Symphonic Fantasia in E-flat major, Op. 46"
+              title="Henry Kimball Hadley - Symphonic Fantasia in E-flat major"
               caption={
                 <>
-                  Henry Kimball Hadley — <em>Symphonic Fantasia in E-flat major, Op. 46</em> (1904)
+                  Henry Kimball Hadley — <em>Symphonic Fantasia in E-flat major</em> (1904)
                 </>
               }
             />
@@ -297,10 +297,10 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
           <div className="mt-6 flex flex-wrap items-center justify-center gap-4">
             <ScoreSnippetTrigger
               src={fantasiaCoverSrc}
-              alt="Symphonic Fantasia in E-flat major, Op. 46 — published score excerpt"
+              alt="Symphonic Fantasia in E-flat major — published score excerpt"
               buttonLabel="SCORE SNIPPET"
               modalTitle="Score excerpt"
-              modalSubtitle="Symphonic Fantasia in E-flat major, Op. 46 (G. Schirmer, 1907)"
+              modalSubtitle="Symphonic Fantasia in E-flat major (G. Schirmer, 1907)"
             />
           </div>
         </section>
@@ -349,7 +349,7 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
                     Programme note by the composer
                   </h3>
                   <p className="font-serif italic text-xs sm:text-sm text-stone-600">
-                    Symphony No. 1 in D minor, Op. 25, &ldquo;Youth and Life&rdquo; (1897)
+                    Symphony No. 1 in D minor, &ldquo;Youth and Life&rdquo; (1897)
                   </p>
                 </div>
                 <button
