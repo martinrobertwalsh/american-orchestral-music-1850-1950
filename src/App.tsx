@@ -1,3 +1,4 @@
+import {CollectionBrowser} from './components/CollectionBrowser';
 import React, { useState, useEffect, useRef } from 'react';
 import { HeroSection } from './components/HeroSection';
 import { HomeColumns } from './components/HomeColumns';
@@ -9,6 +10,9 @@ import { trackPage } from './lib/analytics';
 import { Mail, Send, CheckCircle2, Library, Music, FolderArchive } from 'lucide-react';
 
 export default function App() {
+ const [collection,setCollection]=useState<'archive'|'to-follow'>('archive');
+ const [collectionReset,setCollectionReset]=useState(0);
+
   const [activeTab, setActiveTab] = useState<'home' | 'welcome' | 'to-follow' | 'archive' | 'contact'>('home');
   const [isWelcomeModalOpen, setIsWelcomeModalOpen] = useState<boolean>(false);
   const [showArrivalPopup, setShowArrivalPopup] = useState<boolean>(true);
@@ -28,6 +32,7 @@ export default function App() {
   const wasWelcomeOpenRef = useRef<boolean>(false);
 
   const handleTabChange = (tab: 'home' | 'welcome' | 'to-follow' | 'archive' | 'contact') => {
+ if(tab==='archive'||tab==='to-follow')setCollection(tab);if(tab==='home'||tab==='archive'||tab==='to-follow')setCollectionReset(v=>v+1);
     if (tab === 'contact' && activeTab !== 'contact') {
       if (activeTab === 'to-follow' || activeTab === 'archive') {
         setPreviousTab(activeTab);
@@ -132,25 +137,7 @@ export default function App() {
 
       {/* Main Tab Views */}
       <main className="flex-1">
-        {/* HOME TAB: 3 Short Clickable Columns or Featured Composer Article */}
-        {activeTab === 'home' && !isFeaturedOpen && (
-          <HomeColumns
-            onOpenFeatured={handleOpenFeaturedFromHome}
-            onOpenArchive={() => handleTabChange('archive')}
-            onOpenToFollow={() => handleTabChange('to-follow')}
-          />
-        )}
-
-        {activeTab === 'home' && isFeaturedOpen && (
-          <HenryKimballHadleyPost
-            isFeatured={true}
-            onBack={() => {
-              setIsFeaturedOpen(false);
-              window.scrollTo({ top: 0, behavior: 'smooth' });
-            }}
-          />
-        )}
-
+{(activeTab==='home'||activeTab==='archive'||activeTab==='to-follow')&&<CollectionBrowser collection={collection} resetKey={collectionReset} onChange={handleTabChange}/>}
         {/* WELCOME TAB: Curator's Welcome & Historical Context */}
         {activeTab === 'welcome' && (
           <div className="max-w-4xl mx-auto px-4 sm:px-6 py-12">
@@ -199,14 +186,10 @@ export default function App() {
         )}
 
         {/* TO FOLLOW TAB: Arthur Hervey, Norman O'Neill, Percy Godfrey, R. O. Morris, Percy Sherwood, Sam Hartley Braithwaite, William George Cusins, Ernest Austin, Emanuel Moór, Mary Anderson Lucas, Arthur Hinton, William Henry "Billy" Reed */}
-        {activeTab === 'to-follow' && (
-          <ToFollowTab key={toFollowKey} />
-        )}
+        
 
         {/* ARCHIVE TAB: Walter Macfarren, Tobias Matthay, Francis Cunningham Woods, William Fenney, William Henry Speer */}
-        {activeTab === 'archive' && (
-          <ArchiveTab key={archiveKey} />
-        )}
+        
 
         {/* CONTACT TAB: Direct Inquiry Form */}
         {activeTab === 'contact' && (

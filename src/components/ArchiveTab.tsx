@@ -1,3 +1,4 @@
+import {HenryKimballHadleyPost} from './HenryKimballHadleyPost';
 import React, { useState, useEffect, useRef } from 'react';
 import { GeorgeWhitefieldChadwickPost } from './GeorgeWhitefieldChadwickPost';
 import { AdolfWeidigPost } from './AdolfWeidigPost';
@@ -16,6 +17,7 @@ export interface ArchiveArticle {
 }
 
 export const ARCHIVE_ARTICLES: ArchiveArticle[] = [
+ {id:'hadley',name:'Henry Kimball Hadley',dates:'1871–1937',image:import.meta.env.BASE_URL+'assets/aistudio/hadley_portrait.webp?v=1',quote:'',notableWork:'Symphony No. 1 — Youth and Life (1897) · Symphonic Fantasia (1904)',tags:['Henry Kimball Hadley']},
   {
     id: 'chadwick',
     name: 'George Whitefield Chadwick',
@@ -100,6 +102,7 @@ export const ArchiveTab: React.FC<ArchiveTabProps> = ({ initialArticleId = null 
     window.scrollTo({ top: 380, behavior: 'smooth' });
   };
 
+ if(selectedArticleId==='hadley')return <HenryKimballHadleyPost onBack={handleBackToCarousel}/>;
   // Selected Article Views
   if (selectedArticleId === 'chadwick') {
     return <GeorgeWhitefieldChadwickPost onBack={handleBackToCarousel} />;
@@ -112,14 +115,7 @@ export const ArchiveTab: React.FC<ArchiveTabProps> = ({ initialArticleId = null 
   }
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
-      {/* Header bar: Centred title on the page */}
-      <div className="border-b border-stone-200/80 pb-4 text-center">
-        <h2 className="font-serif text-2xl sm:text-3xl font-bold tracking-wide text-amber-900">
-          ARCHIVE <span className="font-normal text-stone-500 text-xl sm:text-2xl">– all complete works</span>
-        </h2>
-      </div>
-
+    <div className="w-full min-w-0">
       {/* Scrolling Carousel with archive cards */}
       <CardsCarousel
         cards={archiveCards}
