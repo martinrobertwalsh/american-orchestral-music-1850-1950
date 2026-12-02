@@ -1,3 +1,4 @@
+import {CompactRecordingPage} from './CompactRecordingPage';
 import {AudioLoadingLabel} from './AudioLoadingLabel';
 import React, { useState } from 'react';
 import { ArrowUp, ArrowLeft, Play, Volume2, ZoomIn } from 'lucide-react';
@@ -54,7 +55,7 @@ export const GeorgeWhitefieldChadwickPost: React.FC<GeorgeWhitefieldChadwickPost
   };
 
   return (
-    <article
+    <CompactRecordingPage><article
       id="george-whitefield-chadwick-post"
       className="w-full bg-[#FAF8F5] text-stone-900 py-12 px-4 sm:px-6 lg:px-8 selection:bg-amber-200 selection:text-stone-900"
     >
@@ -243,6 +244,6 @@ export const GeorgeWhitefieldChadwickPost: React.FC<GeorgeWhitefieldChadwickPost
           </div>
         )}
       </div>
-    </article>
+    </article></CompactRecordingPage>
   );
 };
