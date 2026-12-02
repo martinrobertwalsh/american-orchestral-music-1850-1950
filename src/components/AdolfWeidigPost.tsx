@@ -105,6 +105,25 @@ export const AdolfWeidigPost: React.FC<AdolfWeidigPostProps> = ({
                   </div>
                   
                 <AudioLoadingLabel player={symphonyPlayer} speaker/></button>
+<div data-top-movement-controls="" className="top-movement-controls mt-4 flex flex-wrap items-center justify-center gap-2">
+              {WEIDIG_SYMPHONY_MOVEMENTS.map((mov) => (
+                <button
+                  key={mov.num}
+                  type="button"
+                  onClick={() => handleJumpToSymphonyMovement(mov)}
+                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 border border-stone-300 rounded font-serif text-xs sm:text-sm font-semibold transition-all cursor-pointer shadow-2xs whitespace-nowrap ${
+                    activeSymphonyMovement === mov.num
+                      ? 'bg-amber-100 ring-2 ring-amber-800 text-stone-900 shadow-xs'
+                      : 'bg-white hover:bg-amber-50 text-stone-800 hover:border-amber-400'
+                  }`}
+                  title={`Jump to ${mov.label}`}
+                >
+                  <Play className="w-3 h-3 text-amber-900 shrink-0" />
+                  <span>{mov.label}</span>
+                </button>
+              ))}
+            </div>
+
               </div>
             </div>
 
