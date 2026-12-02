@@ -103,8 +103,8 @@ export const GeorgeWhitefieldChadwickPost: React.FC<GeorgeWhitefieldChadwickPost
                   <div className="min-w-0 font-serif text-sm sm:text-base font-bold text-stone-900 group-hover:text-amber-950 leading-snug">
                     Symphony No. 1 in C major
                   </div>
-                  <Volume2 className="w-4 h-4 text-amber-900 shrink-0 transition-transform group-hover:scale-110" />
-                <AudioLoadingLabel player={symphonyPlayer}/></button>
+                  
+                <AudioLoadingLabel player={symphonyPlayer} speaker/></button>
               </div>
             </div>
 
