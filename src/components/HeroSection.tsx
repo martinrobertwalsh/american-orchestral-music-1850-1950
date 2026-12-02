@@ -79,7 +79,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
 
       {/* Buttons Directly Under Image: HOME · MENU (WELCOME, FULL WORKS, FORTHCOMING, CONTACT) - Sticky at top of page while scrolling */}
       <nav className="w-full bg-[#FAF8F5]/95 backdrop-blur-md border-y border-stone-300 py-2 sm:py-2.5 px-4 sticky top-0 z-50 shadow-md">
-        <div className="relative max-w-4xl mx-auto flex items-center justify-center gap-2 sm:gap-5">
+        <div className="country-action-bar relative max-w-4xl mx-auto grid grid-cols-4 items-center gap-1 sm:gap-5">
           <button type="button" onClick={()=>window.location.assign('/orchestral-music-1850-1950/')} className="min-h-[32px] w-[6.5rem] sm:w-[7rem] px-1 py-1 rounded font-serif text-xs sm:text-sm leading-tight font-bold tracking-wider uppercase transition-colors cursor-pointer inline-flex items-center justify-center whitespace-nowrap bg-white text-stone-700 hover:text-amber-800 border border-stone-300 shadow-[0_6px_14px_-2px_rgba(28,25,23,0.26)] focus-visible:outline-2 focus-visible:outline-amber-800">MAIN INDEX</button>
         <button
             onClick={() => {
@@ -127,7 +127,8 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
 </div>
             )}
           </div>
-        </div>
+        <button type="button" onClick={()=>{setIsMenuOpen(false);onTabChange('contact');}} className="min-h-[32px] w-[6.5rem] sm:w-[7rem] px-1 py-1 rounded font-serif text-xs sm:text-sm leading-tight font-bold tracking-wider uppercase transition-colors cursor-pointer bg-white text-stone-700 hover:text-amber-800 border border-stone-300 shadow-[0_6px_14px_-2px_rgba(28,25,23,0.26)] focus-visible:outline-2 focus-visible:outline-amber-800">CONTACT</button>
+      </div>
       </nav>
     </>
   );
