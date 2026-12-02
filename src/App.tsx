@@ -1,3 +1,4 @@
+import {initialSharedCollection} from './utils/shareNavigation';
 import {PageLoadBoundary} from './components/PageLoadBoundary';
 import {CollectionBrowser} from './components/CollectionBrowser';
 import React, { useState, useEffect, useRef } from 'react';
@@ -9,7 +10,7 @@ import { trackPage } from './lib/analytics';
 import { Mail, Send, CheckCircle2, Library, Music, FolderArchive } from 'lucide-react';
 
 export default function App() {
- const [collection,setCollection]=useState<'archive'|'to-follow'>('archive');
+ const [collection,setCollection]=useState<'archive'|'to-follow'>(initialSharedCollection);
  const [collectionReset,setCollectionReset]=useState(0);
 
   const [activeTab, setActiveTab] = useState<'home' | 'welcome' | 'to-follow' | 'archive' | 'contact'>('home');

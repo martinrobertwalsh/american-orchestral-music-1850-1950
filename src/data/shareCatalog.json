@@ -1,0 +1,65 @@
+[
+  {
+    "id": "hadley",
+    "name": "Henry Kimball Hadley",
+    "dates": "1871–1937",
+    "work": "Symphony No. 1 — Youth and Life (1897) · Symphonic Fantasia (1904)",
+    "image": "/american-orchestral-music-1850-1950/assets/aistudio/hadley_portrait.webp?v=1",
+    "collection": "archive",
+    "url": "https://martinrobertwalsh.github.io/american-orchestral-music-1850-1950/share/archive/hadley/"
+  },
+  {
+    "id": "chadwick",
+    "name": "George Whitefield Chadwick",
+    "dates": "1854–1931",
+    "work": "Symphony No. 1 in C major (1882)",
+    "image": "/american-orchestral-music-1850-1950/assets/aistudio/chadwick_portrait.webp?v=1",
+    "collection": "archive",
+    "url": "https://martinrobertwalsh.github.io/american-orchestral-music-1850-1950/share/archive/chadwick/"
+  },
+  {
+    "id": "weidig",
+    "name": "Adolf Weidig",
+    "dates": "1867–1931",
+    "work": "Symphony in E-flat major (1890)",
+    "image": "/american-orchestral-music-1850-1950/assets/aistudio/weidig_portrait.webp?v=1",
+    "collection": "archive",
+    "url": "https://martinrobertwalsh.github.io/american-orchestral-music-1850-1950/share/archive/weidig/"
+  },
+  {
+    "id": "bonvin",
+    "name": "Ludwig Bonvin",
+    "dates": "1850–1939",
+    "work": "Symphony in G minor (1902)",
+    "image": "/american-orchestral-music-1850-1950/assets/aistudio/bonvin_portrait.webp?v=1",
+    "collection": "archive",
+    "url": "https://martinrobertwalsh.github.io/american-orchestral-music-1850-1950/share/archive/bonvin/"
+  },
+  {
+    "id": "kolar",
+    "name": "Victor Kolar",
+    "dates": "1888–1957",
+    "work": "Americana (1912)",
+    "image": "/american-orchestral-music-1850-1950/assets/aistudio/victor_kolar_portrait.webp",
+    "collection": "to-follow",
+    "url": "https://martinrobertwalsh.github.io/american-orchestral-music-1850-1950/share/to-follow/kolar/"
+  },
+  {
+    "id": "pietsch",
+    "name": "Edna Frida Pietsch",
+    "dates": "1894–1982",
+    "work": "Symphony in A major (Undated)",
+    "image": "/american-orchestral-music-1850-1950/assets/aistudio/pietsch_portrait.webp?v=1",
+    "collection": "to-follow",
+    "url": "https://martinrobertwalsh.github.io/american-orchestral-music-1850-1950/share/to-follow/pietsch/"
+  },
+  {
+    "id": "foerster",
+    "name": "Adolph Martin Foerster",
+    "dates": "1854–1927",
+    "work": "The Falconer (by 1893)",
+    "image": "/american-orchestral-music-1850-1950/assets/aistudio/foerster_portrait.webp?v=2",
+    "collection": "to-follow",
+    "url": "https://martinrobertwalsh.github.io/american-orchestral-music-1850-1950/share/to-follow/foerster/"
+  }
+]
