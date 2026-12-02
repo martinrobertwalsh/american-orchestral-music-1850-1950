@@ -1,3 +1,4 @@
+import {AudioLoadingLabel} from './AudioLoadingLabel';
 import {HadleySymphonyReview} from './HadleySymphonyReview';
 import React, { useEffect, useState } from 'react';
 import { ArrowUp, ArrowLeft, BookOpen, Play, Volume2, X, ZoomIn } from 'lucide-react';
@@ -123,7 +124,7 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
                       Symphony No. 1 in D minor, &ldquo;Youth and Life&rdquo;
                     </div>
                     <Volume2 className="w-4 h-4 text-amber-900 shrink-0 transition-transform group-hover:scale-110" />
-                  </button>
+                  <AudioLoadingLabel player={symphonyPlayer}/></button>
 
                   <button
                     type="button"
@@ -134,7 +135,7 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
                       Symphonic Fantasia in E-flat major
                     </div>
                     <Volume2 className="w-4 h-4 text-amber-900 shrink-0 transition-transform group-hover:scale-110" />
-                  </button>
+                  <AudioLoadingLabel player={fantasiaPlayer}/></button>
                 </div>
               </div>
             </div>
