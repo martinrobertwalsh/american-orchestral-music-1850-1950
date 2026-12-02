@@ -137,7 +137,7 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
                 <div className="space-y-2">
                   <button
                     type="button"
-                    onClick={() => scrollToSection('hadley-symphony-1-youtube-player-container')}
+                    onClick={() => { symphonyPlayer.play(); scrollToSection('hadley-symphony-1-youtube-player-container'); }}
                     className="w-full flex items-center justify-between gap-2 px-3 py-2 bg-[#FAF8F5] hover:bg-amber-50/70 border border-stone-300 hover:border-amber-800/60 rounded-md text-left transition-colors cursor-pointer group"
                   >
                     <div className="min-w-0 font-serif text-sm sm:text-base font-bold text-stone-900 group-hover:text-amber-950 leading-snug">
@@ -148,7 +148,7 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
 
                   <button
                     type="button"
-                    onClick={() => scrollToSection('hadley-symphonic-fantasia-youtube-player-container')}
+                    onClick={() => { fantasiaPlayer.play(); scrollToSection('hadley-symphonic-fantasia-youtube-player-container'); }}
                     className="w-full flex items-center justify-between gap-2 px-3 py-2 bg-[#FAF8F5] hover:bg-amber-50/70 border border-stone-300 hover:border-amber-800/60 rounded-md text-left transition-colors cursor-pointer group"
                   >
                     <div className="min-w-0 font-serif text-sm sm:text-base font-bold text-stone-900 group-hover:text-amber-950 leading-snug">
