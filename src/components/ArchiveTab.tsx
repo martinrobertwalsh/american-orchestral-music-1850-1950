@@ -24,7 +24,7 @@ export const ARCHIVE_ARTICLES: ArchiveArticle[] = [
     dates: '1854–1931',
     image: `${import.meta.env.BASE_URL}assets/aistudio/chadwick_portrait.webp?v=1`,
     quote: '“Symphony No. 1 in C major”',
-    notableWork: 'Symphony No. 1 in C major (1882)',
+    notableWork: 'Symphony No. 1 (1882)',
     tags: [
       'George Whitefield Chadwick',
       'Symphony No. 1',
@@ -41,7 +41,7 @@ export const ARCHIVE_ARTICLES: ArchiveArticle[] = [
     dates: '1867–1931',
     image: `${import.meta.env.BASE_URL}assets/aistudio/weidig_portrait.webp?v=1`,
     quote: '“Symphony in E-flat major (1890)”',
-    notableWork: 'Symphony in E-flat major (1890)',
+    notableWork: 'Symphony (1890)',
     tags: [
       'Adolf Weidig',
       'Symphony in E-flat major',
@@ -57,7 +57,7 @@ export const ARCHIVE_ARTICLES: ArchiveArticle[] = [
     dates: '1850–1939',
     image: `${import.meta.env.BASE_URL}assets/aistudio/bonvin_portrait.webp?v=1`,
     quote: '“Symphony in G minor (1902)”',
-    notableWork: 'Symphony in G minor (1902)',
+    notableWork: 'Symphony (1902)',
     tags: [
       'Ludwig Bonvin',
       'Symphony in G minor',
