@@ -1,13 +1,13 @@
 import {CompactRecordingPage} from './CompactRecordingPage';
-import {AudioLoadingLabel} from './AudioLoadingLabel';
+import {ArchiveAudioPlayer} from './ArchiveAudioPlayer';
 import React, { useEffect, useState } from 'react';
 import { ArrowUp, ArrowLeft, Play, Volume2, ZoomIn } from 'lucide-react';
 import { QuaversIcon } from './QuaversIcon';
-import { FramedYouTubePlayer } from './FramedYouTubePlayer';
-import { ScoreSnippetTrigger } from './ScoreSnippetTrigger';
-import { useYouTubeWorkPlayer } from '../utils/youtubePlayer';
 
-const BONVIN_YT_VIDEO_ID = 'bQ8Ruu3rqGs';
+import { ScoreSnippetTrigger } from './ScoreSnippetTrigger';
+
+
+
 
 interface SymphonyMovement {
   num: number;
@@ -18,9 +18,9 @@ interface SymphonyMovement {
 
 const BONVIN_SYMPHONY_MOVEMENTS: SymphonyMovement[] = [
   { num: 1, label: '1st mov', timeStr: '00:00', time: 0 },
-  { num: 2, label: '2nd mov', timeStr: '07:35', time: 455 },
-  { num: 3, label: '3rd mov', timeStr: '14:41', time: 881 },
-  { num: 4, label: '4th mov', timeStr: '18:58', time: 1138 },
+  { num: 2, label: '2nd mov', timeStr: '07:32', time: 452.049 },
+  { num: 3, label: '3rd mov', timeStr: '14:41', time: 881.632688 },
+  { num: 4, label: '4th mov', timeStr: '18:57', time: 1137.972292 },
 ];
 
 interface LudwigBonvinPostProps {
@@ -33,19 +33,10 @@ export const LudwigBonvinPost: React.FC<LudwigBonvinPostProps> = ({
   isFeatured = false,
 }) => {
   const [activeImageModal, setActiveImageModal] = useState<string | null>(null);
-  const [activeSymphonyMovement, setActiveSymphonyMovement] = useState<number | null>(null);
-  const symphonyPlayer = useYouTubeWorkPlayer(BONVIN_YT_VIDEO_ID);
   const portraitSrc = `${import.meta.env.BASE_URL}assets/aistudio/bonvin_portrait.webp?v=1`;
   const scoreSnippetSrc = `${import.meta.env.BASE_URL}assets/aistudio/snippet_331d4da0.jpg`;
 
-  const handleJumpToSymphonyMovement = (mov: SymphonyMovement) => {
-    setActiveSymphonyMovement(mov.num);
-    if (mov.time === 0) {
-      symphonyPlayer.playFromStart();
-    } else {
-      symphonyPlayer.seekWithFade(mov.time);
-    }
-  };
+
 
   const scrollToSection = (id: string) => {
     const el = document.getElementById(id);
@@ -100,47 +91,6 @@ export const LudwigBonvinPost: React.FC<LudwigBonvinPostProps> = ({
 
           <div className="flex-1 min-w-0 w-full flex flex-col gap-5">
             {/* Audio Realisation Work-Page Selector */}
-            <div id="bonvin-audio-selector" className="w-full sm:w-3/4 scroll-mt-24">
-              <div className="w-full bg-white border border-stone-300 rounded-lg px-3.5 py-2.5 sm:px-4 sm:py-3 shadow-2xs text-left">
-                <div className="flex items-center gap-2 mb-2">
-                  <span className="font-serif text-base sm:text-lg font-bold tracking-wider text-amber-900 uppercase">
-                    Audio Realisation
-                  </span>
-                  <QuaversIcon ascending className="w-5 h-5 sm:w-6 sm:h-6 shrink-0" />
-                </div>
-
-                <button
-                  type="button"
-                  onClick={() => { symphonyPlayer.togglePlay(); }}
-                  className="audio-work-link w-full flex items-center justify-between gap-2 px-3 py-2 bg-[#FAF8F5] hover:bg-amber-50/70 border border-stone-300 hover:border-amber-800/60 rounded-md text-left transition-colors cursor-pointer group"
-                >
-                  <div className="min-w-0 font-serif text-sm sm:text-base font-bold text-stone-900 group-hover:text-amber-950 leading-snug">
-                    Symphony in G minor (1902)
-                  </div>
-                  
-                <AudioLoadingLabel player={symphonyPlayer} speaker/></button>
-<div data-top-movement-controls="" className="top-movement-controls mt-4 flex flex-wrap items-center justify-center gap-2">
-              {BONVIN_SYMPHONY_MOVEMENTS.map((mov) => (
-                <button
-                  key={mov.num}
-                  type="button"
-                  onClick={() => handleJumpToSymphonyMovement(mov)}
-                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 border border-stone-300 rounded font-serif text-xs sm:text-sm font-semibold transition-all cursor-pointer shadow-2xs whitespace-nowrap ${
-                    activeSymphonyMovement === mov.num
-                      ? 'bg-amber-100 ring-2 ring-amber-800 text-stone-900 shadow-xs'
-                      : 'bg-white hover:bg-amber-50 text-stone-800 hover:border-amber-400'
-                  }`}
-                  title={`Jump to ${mov.label}`}
-                >
-                  <Play className="w-3 h-3 text-amber-900 shrink-0" />
-                  <span>{mov.label}</span>
-                </button>
-              ))}
-            </div>
-
-              </div>
-            </div>
-
             <p className="font-serif text-stone-800 text-lg sm:text-xl leading-relaxed text-left first-letter:text-5xl first-letter:font-bold first-letter:text-stone-900 first-letter:float-left first-letter:mr-3 first-letter:mt-1 first-letter:leading-none">
               Ludwig Bonvin (1850&ndash;1939) was a Swiss-American composer, organist, conductor and Jesuit priest whose output embraced both sacred music and the concert hall. Born in Sierre, Switzerland, on 17 February 1850, he initially studied medicine in Vienna and later law in Sion before entering the Jesuit order in 1874. Largely self-taught as a musician, he developed his skills through practical work as an organist and choirmaster. He was ordained in England in 1885.
             </p>
@@ -174,37 +124,11 @@ export const LudwigBonvinPost: React.FC<LudwigBonvinPostProps> = ({
               </p>
             </div>
 
-            {/* Embedded YouTube Recording */}
-            <FramedYouTubePlayer
-              player={symphonyPlayer}
-              iframeId="bonvin-symphony-gminor-youtube-player"
-              title="Ludwig Bonvin - Symphony in G minor (1902)"
-              caption={
-                <>
-                  Ludwig Bonvin — <em>Symphony in G minor</em> (1902)
-                </>
-              }
-            />
+            {/* Internet Archive audio recording */}
+            <ArchiveAudioPlayer title="Symphony in G minor (1902)" src="https://archive.org/download/bonvin-symphony-no-1/Bonvin%20Symphony%20No%201.mp3" showBack movements={BONVIN_SYMPHONY_MOVEMENTS} />
 
             {/* Interactive Movement Timestamp Buttons */}
-            <div className="mt-4 flex flex-wrap items-center justify-center gap-2">
-              {BONVIN_SYMPHONY_MOVEMENTS.map((mov) => (
-                <button
-                  key={mov.num}
-                  type="button"
-                  onClick={() => handleJumpToSymphonyMovement(mov)}
-                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 border border-stone-300 rounded font-serif text-xs sm:text-sm font-semibold transition-all cursor-pointer shadow-2xs whitespace-nowrap ${
-                    activeSymphonyMovement === mov.num
-                      ? 'bg-amber-100 ring-2 ring-amber-800 text-stone-900 shadow-xs'
-                      : 'bg-white hover:bg-amber-50 text-stone-800 hover:border-amber-400'
-                  }`}
-                  title={`Jump to ${mov.label}`}
-                >
-                  <Play className="w-3 h-3 text-amber-900 shrink-0" />
-                  <span>{mov.label}</span>
-                </button>
-              ))}
-            </div>
+
           </div>
 
           {/* Symphony in G minor Score Excerpt Popup */}

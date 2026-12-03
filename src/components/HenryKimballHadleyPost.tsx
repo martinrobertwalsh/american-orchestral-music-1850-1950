@@ -182,7 +182,7 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
             </div>
 
             {/* Internet Archive audio recording */}
-            <ArchiveAudioPlayer title="Symphonic Fantasia in E-flat major (1904)" src="https://archive.org/download/henry-hadley-symphonic-fantasia-walsh/Fantasia.mp3" />
+            <ArchiveAudioPlayer title="Hadley Fantasia (1904)" src="https://archive.org/download/henry-hadley-symphonic-fantasia-walsh/Fantasia.mp3" />
 
           </div>
 
