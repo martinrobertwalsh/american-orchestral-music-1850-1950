@@ -1,3 +1,4 @@
+import {ArchiveAudioPlayer} from './ArchiveAudioPlayer';
 import {CompactRecordingPage} from './CompactRecordingPage';
 import {AudioLoadingLabel} from './AudioLoadingLabel';
 import {HadleySymphonyReview} from './HadleySymphonyReview';
@@ -9,7 +10,7 @@ import { ScoreSnippetTrigger } from './ScoreSnippetTrigger';
 import { useYouTubeWorkPlayer } from '../utils/youtubePlayer';
 
 const HADLEY_SYMPHONY_YT_VIDEO_ID = '9DkEb2KtgLA';
-const HADLEY_FANTASIA_YT_VIDEO_ID = 'IyxoALXGtjc';
+
 
 interface SymphonyMovement {
   num: number;
@@ -38,7 +39,7 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
   const [isProgrammeNoteOpen, setIsProgrammeNoteOpen] = useState<boolean>(false);
   const [activeSymphonyMovement, setActiveSymphonyMovement] = useState<number | null>(null);
   const symphonyPlayer = useYouTubeWorkPlayer(HADLEY_SYMPHONY_YT_VIDEO_ID, undefined, 4);
-  const fantasiaPlayer = useYouTubeWorkPlayer(HADLEY_FANTASIA_YT_VIDEO_ID);
+
 
   const handleJumpToSymphonyMovement = (mov: SymphonyMovement) => {
     setActiveSymphonyMovement(mov.num);
@@ -144,18 +145,6 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
                 </button>
               ))}
             </div>
-
-
-                  <button
-                    type="button"
-                    onClick={() => { fantasiaPlayer.togglePlay(); }}
-                    className="audio-work-link w-full flex items-center justify-between gap-2 px-3 py-2 bg-[#FAF8F5] hover:bg-amber-50/70 border border-stone-300 hover:border-amber-800/60 rounded-md text-left transition-colors cursor-pointer group"
-                  >
-                    <div className="min-w-0 font-serif text-sm sm:text-base font-bold text-stone-900 group-hover:text-amber-950 leading-snug">
-                      Symphonic Fantasia in E-flat major
-                    </div>
-                    
-                  <AudioLoadingLabel player={fantasiaPlayer} speaker/></button>
                 </div>
               </div>
             </div>
@@ -273,16 +262,7 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
             </div>
 
             {/* Embedded YouTube Recording */}
-            <FramedYouTubePlayer
-              player={fantasiaPlayer}
-              iframeId="hadley-symphonic-fantasia-youtube-player"
-              title="Henry Kimball Hadley - Symphonic Fantasia in E-flat major"
-              caption={
-                <>
-                  Henry Kimball Hadley — <em>Symphonic Fantasia in E-flat major</em> (1904)
-                </>
-              }
-            />
+            <ArchiveAudioPlayer title="Symphonic Fantasia in E-flat major (1904)" src="https://archive.org/download/henry-hadley-symphonic-fantasia-walsh/Fantasia.mp3" />
 
           </div>
 
