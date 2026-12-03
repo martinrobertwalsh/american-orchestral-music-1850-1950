@@ -92,7 +92,7 @@ export const GeorgeWhitefieldChadwickPost: React.FC<GeorgeWhitefieldChadwickPost
         </div>
 
         {/* Work Page — Symphony No. 1 in C major */}
-        <section
+        <section data-work-about={0}
           id="chadwick-symphony-1"
           className="mt-14 pt-8 border-t-2 border-stone-300/70 scroll-mt-20"
         >

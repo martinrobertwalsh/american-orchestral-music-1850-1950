@@ -113,7 +113,7 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
         </div>
 
         {/* Work Page 1 — Symphony No. 1 in D minor, "Youth and Life" */}
-        <section
+        <section data-work-about={0}
           id="hadley-symphony-1"
           className="mt-14 pt-8 border-t-2 border-stone-300/70 scroll-mt-20"
         >
@@ -163,7 +163,7 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
         </section>
 
         {/* Work Page 2 — Symphonic Fantasia in E-flat major */}
-        <section
+        <section data-work-about={1}
           id="hadley-symphonic-fantasia"
           className="mt-12 pt-8 border-t-2 border-stone-300/70 scroll-mt-20"
         >

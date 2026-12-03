@@ -96,7 +96,7 @@ export const AdolfWeidigPost: React.FC<AdolfWeidigPostProps> = ({
         </div>
 
         {/* Work Page — Symphony in E-flat major (1890) */}
-        <section
+        <section data-work-about={0}
           id="weidig-symphony-eflat"
           className="mt-14 pt-8 border-t-2 border-stone-300/70 scroll-mt-20"
         >

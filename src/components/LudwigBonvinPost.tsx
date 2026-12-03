@@ -109,7 +109,7 @@ export const LudwigBonvinPost: React.FC<LudwigBonvinPostProps> = ({
         </div>
 
         {/* Work Page — Symphony in G minor (1902) */}
-        <section
+        <section data-work-about={0}
           id="bonvin-symphony-gminor"
           className="mt-14 pt-8 border-t-2 border-stone-300/70 scroll-mt-20"
         >
