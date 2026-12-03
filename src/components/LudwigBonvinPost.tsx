@@ -109,14 +109,11 @@ export const LudwigBonvinPost: React.FC<LudwigBonvinPostProps> = ({
         </div>
 
         {/* Work Page — Symphony in G minor (1902) */}
-        <section data-work-about={0}
+        <section data-work-about={0} data-work-movements={["Allegro, non troppo","Largo espressivo","Scherzo: Allegro vivace, ma non troppo","Finale: Allegro risoluto"]}
           id="bonvin-symphony-gminor"
           className="mt-14 pt-8 border-t-2 border-stone-300/70 scroll-mt-20"
         >
           <div className="text-center mb-8 pb-6 border-b border-stone-200">
-            <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-stone-900 mb-6">
-              Symphony in G minor (1902)
-            </h2>
 
             <div className="font-serif text-stone-800 text-lg sm:text-xl leading-relaxed space-y-6 text-left mb-8">
               <p>

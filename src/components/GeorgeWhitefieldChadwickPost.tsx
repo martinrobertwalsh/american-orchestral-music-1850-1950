@@ -92,14 +92,11 @@ export const GeorgeWhitefieldChadwickPost: React.FC<GeorgeWhitefieldChadwickPost
         </div>
 
         {/* Work Page — Symphony No. 1 in C major */}
-        <section data-work-about={0}
+        <section data-work-about={0} data-work-movements={["Lento – Allegro molto e sostenuto","Allegro molto vivace","Adagio molto espressivo","Finale: Allegro moderato"]}
           id="chadwick-symphony-1"
           className="mt-14 pt-8 border-t-2 border-stone-300/70 scroll-mt-20"
         >
           <div className="text-center mb-8 pb-6 border-b border-stone-200">
-            <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-stone-900 mb-6">
-              Symphony No. 1 in C major
-            </h2>
 
             <div className="font-serif text-stone-800 text-lg sm:text-xl leading-relaxed space-y-6 text-left mb-8">
               <p>

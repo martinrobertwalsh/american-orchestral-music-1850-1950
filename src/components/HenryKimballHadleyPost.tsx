@@ -113,14 +113,11 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
         </div>
 
         {/* Work Page 1 — Symphony No. 1 in D minor, "Youth and Life" */}
-        <section data-work-about={0}
+        <section data-work-about={0} data-work-movements={["Andante maestoso","Andante con moto","Scherzo","Finale: Allegro con moto"]}
           id="hadley-symphony-1"
           className="mt-14 pt-8 border-t-2 border-stone-300/70 scroll-mt-20"
         >
           <div className="text-center mb-8 pb-6 border-b border-stone-200">
-            <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-stone-900 mb-6">
-              Symphony No. 1 in D minor, <em>Youth and Life</em>
-            </h2>
 
             <div className="font-serif text-stone-800 text-lg sm:text-xl leading-relaxed space-y-6 text-left mb-8">
               <p>
@@ -168,9 +165,6 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
           className="mt-12 pt-8 border-t-2 border-stone-300/70 scroll-mt-20"
         >
           <div className="text-center mb-8 pb-6 border-b border-stone-200">
-            <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-stone-900 mb-6">
-              Symphonic Fantasia in E-flat major
-            </h2>
 
             <div className="font-serif text-stone-800 text-lg sm:text-xl leading-relaxed space-y-6 text-left mb-8">
               <p>
