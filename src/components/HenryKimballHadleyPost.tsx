@@ -1,15 +1,15 @@
 import {ArchiveAudioPlayer} from './ArchiveAudioPlayer';
 import {CompactRecordingPage} from './CompactRecordingPage';
-import {AudioLoadingLabel} from './AudioLoadingLabel';
+
 import {HadleySymphonyReview} from './HadleySymphonyReview';
 import React, { useEffect, useState } from 'react';
 import { ArrowUp, ArrowLeft, BookOpen, Play, Volume2, X, ZoomIn } from 'lucide-react';
 import { QuaversIcon } from './QuaversIcon';
-import { FramedYouTubePlayer } from './FramedYouTubePlayer';
-import { ScoreSnippetTrigger } from './ScoreSnippetTrigger';
-import { useYouTubeWorkPlayer } from '../utils/youtubePlayer';
 
-const HADLEY_SYMPHONY_YT_VIDEO_ID = '9DkEb2KtgLA';
+import { ScoreSnippetTrigger } from './ScoreSnippetTrigger';
+
+
+
 
 
 interface SymphonyMovement {
@@ -21,9 +21,9 @@ interface SymphonyMovement {
 
 const HADLEY_SYMPHONY_MOVEMENTS: SymphonyMovement[] = [
   { num: 1, label: '1st mov', timeStr: '00:00', time: 0 },
-  { num: 2, label: '2nd mov', timeStr: '11:43', time: 703 },
-  { num: 3, label: '3rd mov', timeStr: '20:21', time: 1221 },
-  { num: 4, label: '4th mov', timeStr: '27:08', time: 1628 },
+  { num: 2, label: '2nd mov', timeStr: '11:37', time: 697.338792 },
+  { num: 3, label: '3rd mov', timeStr: '20:14', time: 1214.772271 },
+  { num: 4, label: '4th mov', timeStr: '27:00', time: 1620.035959 },
 ];
 
 interface HenryKimballHadleyPostProps {
@@ -37,18 +37,6 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
 }) => {
   const [activeImageModal, setActiveImageModal] = useState<string | null>(null);
   const [isProgrammeNoteOpen, setIsProgrammeNoteOpen] = useState<boolean>(false);
-  const [activeSymphonyMovement, setActiveSymphonyMovement] = useState<number | null>(null);
-  const symphonyPlayer = useYouTubeWorkPlayer(HADLEY_SYMPHONY_YT_VIDEO_ID, undefined, 4);
-
-
-  const handleJumpToSymphonyMovement = (mov: SymphonyMovement) => {
-    setActiveSymphonyMovement(mov.num);
-    if (mov.num === 1) {
-      symphonyPlayer.playFromStart();
-    } else {
-      symphonyPlayer.seekWithFade(mov.time);
-    }
-  };
   const portraitSrc = `${import.meta.env.BASE_URL}assets/aistudio/hadley_portrait.webp?v=1`;
   const symphonyCoverSrc = `${import.meta.env.BASE_URL}assets/aistudio/snippet_95725a3f.jpg`;
   const fantasiaCoverSrc = `${import.meta.env.BASE_URL}assets/aistudio/snippet_f642d40a.jpg`;
@@ -107,48 +95,6 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
 
           <div className="flex-1 min-w-0 w-full flex flex-col gap-5">
             {/* Audio Realisations Work-Page Selector */}
-            <div id="hadley-audio-selector" className="w-full sm:w-3/4 scroll-mt-24">
-              <div className="w-full bg-white border border-stone-300 rounded-lg px-3.5 py-2.5 sm:px-4 sm:py-3 shadow-2xs text-left">
-                <div className="flex items-center gap-2 mb-2">
-                  <span className="font-serif text-base sm:text-lg font-bold tracking-wider text-amber-900 uppercase">
-                    Audio Realisations
-                  </span>
-                  <QuaversIcon ascending className="w-5 h-5 sm:w-6 sm:h-6 shrink-0" />
-                </div>
-
-                <div className="space-y-2">
-                  <button
-                    type="button"
-                    onClick={() => { symphonyPlayer.togglePlay(); }}
-                    className="audio-work-link w-full flex items-center justify-between gap-2 px-3 py-2 bg-[#FAF8F5] hover:bg-amber-50/70 border border-stone-300 hover:border-amber-800/60 rounded-md text-left transition-colors cursor-pointer group"
-                  >
-                    <div className="min-w-0 font-serif text-sm sm:text-base font-bold text-stone-900 group-hover:text-amber-950 leading-snug">
-                      Symphony No. 1 in D minor, &ldquo;Youth and Life&rdquo;
-                    </div>
-                    
-                  <AudioLoadingLabel player={symphonyPlayer} speaker/></button>
-<div data-top-movement-controls="" className="top-movement-controls mt-4 flex flex-wrap items-center justify-center gap-2">
-              {HADLEY_SYMPHONY_MOVEMENTS.map((mov) => (
-                <button
-                  key={mov.num}
-                  type="button"
-                  onClick={() => handleJumpToSymphonyMovement(mov)}
-                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 border border-stone-300 rounded font-serif text-xs sm:text-sm font-semibold transition-all cursor-pointer shadow-2xs whitespace-nowrap ${
-                    activeSymphonyMovement === mov.num
-                      ? 'bg-amber-100 ring-2 ring-amber-800 text-stone-900 shadow-xs'
-                      : 'bg-white hover:bg-amber-50 text-stone-800 hover:border-amber-400'
-                  }`}
-                  title={`Jump to ${mov.label}`}
-                >
-                  <Play className="w-3 h-3 text-amber-900 shrink-0" />
-                  <span>{mov.label}</span>
-                </button>
-              ))}
-            </div>
-                </div>
-              </div>
-            </div>
-
             <p className="font-serif text-stone-800 text-lg sm:text-xl leading-relaxed text-left first-letter:text-5xl first-letter:font-bold first-letter:text-stone-900 first-letter:float-left first-letter:mr-3 first-letter:mt-1 first-letter:leading-none">
               Henry Kimball Hadley (1871–1937) was an American composer and conductor whose career helped establish orchestral music in the United States. Born in Somerville, Massachusetts, on 20 December 1871, he received his earliest musical training from his father before studying composition with George Whitefield Chadwick. Further studies took him to Vienna, where he worked with Eusebius Mandyczewski, and later to Munich to study with Ludwig Thuille.
             </p>
@@ -182,37 +128,11 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
               </p>
             </div>
 
-            {/* Embedded YouTube Recording */}
-            <FramedYouTubePlayer
-              player={symphonyPlayer}
-              iframeId="hadley-symphony-1-youtube-player"
-              title="Henry Kimball Hadley - Symphony No. 1 in D minor, Youth and Life"
-              caption={
-                <>
-                  Henry Kimball Hadley — <em>Symphony No. 1 in D minor, Youth and Life</em> (1897)
-                </>
-              }
-            />
+            {/* Internet Archive audio recording */}
+            <ArchiveAudioPlayer title="Symphony No. 1 in D minor — Youth and Life (1897)" src="https://archive.org/download/hadley-symphony-no-1/Hadley%20Symphony%20No%201.mp3" showBack movements={HADLEY_SYMPHONY_MOVEMENTS} />
 
             {/* Interactive Movement Timestamp Buttons */}
-            <div className="mt-4 flex flex-wrap items-center justify-center gap-2">
-              {HADLEY_SYMPHONY_MOVEMENTS.map((mov) => (
-                <button
-                  key={mov.num}
-                  type="button"
-                  onClick={() => handleJumpToSymphonyMovement(mov)}
-                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 border border-stone-300 rounded font-serif text-xs sm:text-sm font-semibold transition-all cursor-pointer shadow-2xs whitespace-nowrap ${
-                    activeSymphonyMovement === mov.num
-                      ? 'bg-amber-100 ring-2 ring-amber-800 text-stone-900 shadow-xs'
-                      : 'bg-white hover:bg-amber-50 text-stone-800 hover:border-amber-400'
-                  }`}
-                  title={`Jump to ${mov.label}`}
-                >
-                  <Play className="w-3 h-3 text-amber-900 shrink-0" />
-                  <span>{mov.label}</span>
-                </button>
-              ))}
-            </div>
+
 
           </div>
 
@@ -261,7 +181,7 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
               </p>
             </div>
 
-            {/* Embedded YouTube Recording */}
+            {/* Internet Archive audio recording */}
             <ArchiveAudioPlayer title="Symphonic Fantasia in E-flat major (1904)" src="https://archive.org/download/henry-hadley-symphonic-fantasia-walsh/Fantasia.mp3" />
 
           </div>
