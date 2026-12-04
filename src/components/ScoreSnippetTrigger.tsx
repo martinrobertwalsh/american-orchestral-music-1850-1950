@@ -1,7 +1,7 @@
 import {withoutSymphonyKeysInText} from '../utils/symphonyTitleText';
 import {withoutSymphonyKey} from '../utils/symphonyTitle.mjs';
 import React, { useEffect, useState } from 'react';
-import { Music2, X } from 'lucide-react';
+import { X } from 'lucide-react';
 
 export interface ScoreSnippetTriggerProps {
   src: string;
@@ -39,7 +39,7 @@ export const ScoreSnippetTrigger: React.FC<ScoreSnippetTriggerProps> = ({
         onClick={() => setIsOpen(true)}
         className="inline-flex items-center gap-2.5 px-6 py-3 bg-white hover:bg-amber-50/70 border border-stone-300 hover:border-amber-800/60 rounded-lg shadow-xs hover:shadow-sm font-serif text-base sm:text-lg font-semibold text-amber-900 hover:text-amber-950 transition-all cursor-pointer group"
       >
-        <Music2 className="w-5 h-5 text-amber-800 shrink-0" />
+        <span className="shrink-0 text-base leading-none" aria-hidden="true">♫</span>
         <span className="underline decoration-amber-800/40 underline-offset-4 group-hover:decoration-amber-900">
           Snippet
         </span>
