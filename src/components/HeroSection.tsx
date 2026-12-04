@@ -25,6 +25,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
   const archiveTotal = ARCHIVE_ARTICLES.length;
   React.useEffect(()=>{const returnToIndex=()=>{setIsMenuOpen(false);onTabChange('home');};window.addEventListener('fc-composer-index',returnToIndex);return()=>window.removeEventListener('fc-composer-index',returnToIndex);},[onTabChange]);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  useEffect(()=>{const reopen=()=>setIsMenuOpen(true);window.addEventListener('fc-reopen-menu',reopen);return()=>window.removeEventListener('fc-reopen-menu',reopen);},[]);
   const menuRef = useRef<HTMLDivElement>(null);
 
   const isMenuTabActive =
@@ -103,8 +104,8 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
               >
 <div className="menu-quick-links grid grid-cols-3 items-center gap-2 rounded border border-[#bda77e] bg-[#f4eddf] px-3 py-2 mb-2 font-serif text-sm sm:text-base text-amber-900">
 <a role="menuitem" href="/orchestral-music-1850-1950/" onClick={()=>setIsMenuOpen(false)} className="justify-self-start text-left hover:underline underline-offset-4">HOME PAGE</a>
-<button role="menuitem" type="button" onClick={()=>{setIsMenuOpen(false);onOpenWelcome();}} className="justify-self-center text-center hover:underline underline-offset-4 cursor-pointer">WELCOME</button>
-<button role="menuitem" type="button" onClick={()=>{setIsMenuOpen(false);onTabChange('contact');}} className="justify-self-end text-right hover:underline underline-offset-4 cursor-pointer">CONTACT</button>
+<button role="menuitem" type="button" data-menu-popup="welcome" onClick={()=>{setIsMenuOpen(false);onOpenWelcome();}} className="justify-self-center text-center hover:underline underline-offset-4 cursor-pointer">WELCOME</button>
+<button role="menuitem" type="button" data-menu-popup="contact" onClick={()=>{setIsMenuOpen(false);onTabChange('contact');}} className="justify-self-end text-right hover:underline underline-offset-4 cursor-pointer">CONTACT</button>
 </div>
 <CountryMenuLinks onSelect={()=>setIsMenuOpen(false)}/>
 </div>
