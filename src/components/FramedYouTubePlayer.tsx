@@ -1,3 +1,4 @@
+import {withoutSymphonyKey} from '../utils/symphonyTitle.mjs';
 import {PlayerHeading} from './PlayerHeading';
 import {registerNavigationPlayer} from '../utils/navigationAudioFade';
 import {AudioLoadingLabel} from './AudioLoadingLabel';
@@ -92,7 +93,7 @@ export const FramedYouTubePlayer: React.FC<FramedYouTubePlayerProps> = ({
             id={iframeId}
             src={player.iframeSrc || undefined}
             onLoad={player.handleLoad}
-            title={title}
+            title={withoutSymphonyKey(title)}
             tabIndex={-1}
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowFullScreen
@@ -106,12 +107,12 @@ export const FramedYouTubePlayer: React.FC<FramedYouTubePlayerProps> = ({
               onClick={player.togglePlay}
               className="absolute inset-0 z-10 w-full h-full cursor-pointer bg-transparent focus-visible:outline-none"
               title="Click to pause"
-              aria-label={`Pause ${title}`}
+              aria-label={`Pause ${withoutSymphonyKey(title)}`}
             />
           )}
 
           {/* Keep the readable cover visible while the recording plays. */}
-          {!player.isCoverVisible && <div className="absolute inset-0 z-20 pointer-events-none"><FullRecordingCover caption={caption} title={title} sample={aspectClassName.includes('square')}/></div>}
+          {!player.isCoverVisible && <div className="absolute inset-0 z-20 pointer-events-none"><FullRecordingCover caption={caption} title={withoutSymphonyKey(title)} sample={aspectClassName.includes('square')}/></div>}
 
           {/* Clean Archival Thumbnail Cover whenever unstarted or paused — completely hides YouTube's "More videos" overlay */}
           {player.isCoverVisible && (
@@ -119,10 +120,10 @@ export const FramedYouTubePlayer: React.FC<FramedYouTubePlayerProps> = ({
               type="button"
               onClick={player.togglePlay}
               className="absolute inset-0 z-20 w-full h-full cursor-pointer group overflow-hidden bg-stone-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-700"
-              title={displayCurrent > 1 ? `Resume ${title}` : `Play ${title}`}
-              aria-label={displayCurrent > 1 ? `Resume ${title}` : `Play ${title}`}
+              title={displayCurrent > 1 ? `Resume ${withoutSymphonyKey(title)}` : `Play ${withoutSymphonyKey(title)}`}
+              aria-label={displayCurrent > 1 ? `Resume ${withoutSymphonyKey(title)}` : `Play ${withoutSymphonyKey(title)}`}
             >
-              <FullRecordingCover caption={caption} title={title} sample={aspectClassName.includes('square')}/>
+              <FullRecordingCover caption={caption} title={withoutSymphonyKey(title)} sample={aspectClassName.includes('square')}/>
               <div className={'hidden'}>
                 <span className="w-10 h-10 rounded-full bg-[#2A2621]/90 group-hover:bg-[#765B37] border-2 border-[#FAF8F5]/90 text-[#FAF8F5] shadow-lg flex items-center justify-center transition-all duration-200 group-hover:scale-105">
                   {player.isBuffering ? (
@@ -189,7 +190,7 @@ export const FramedYouTubePlayer: React.FC<FramedYouTubePlayerProps> = ({
             disabled={effectiveDuration <= startOffset}
             onChange={(e) => player.seekDirectTo(parseFloat(e.target.value))}
             className="flex-1 min-w-0 h-1.5 accent-[#765B37] bg-stone-300 rounded-lg cursor-pointer disabled:opacity-50"
-            aria-label={`Timeline scrubber for ${title}`}
+            aria-label={`Timeline scrubber for ${withoutSymphonyKey(title)}`}
           />
 
           {/* Tabular Time Display */}
@@ -228,7 +229,7 @@ export const FramedYouTubePlayer: React.FC<FramedYouTubePlayerProps> = ({
               value={player.isMuted ? 0 : player.volume}
               onChange={(e) => player.setUserVolume(parseFloat(e.target.value))}
               className="hidden sm:inline-block w-12 h-1 accent-[#765B37] bg-stone-300 rounded cursor-pointer"
-              aria-label={`Volume slider for ${title}`}
+              aria-label={`Volume slider for ${withoutSymphonyKey(title)}`}
             />
           </div>
         </div>

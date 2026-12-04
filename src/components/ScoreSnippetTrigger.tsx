@@ -1,3 +1,5 @@
+import {withoutSymphonyKeysInText} from '../utils/symphonyTitleText';
+import {withoutSymphonyKey} from '../utils/symphonyTitle.mjs';
 import React, { useEffect, useState } from 'react';
 import { Music, X } from 'lucide-react';
 
@@ -63,7 +65,7 @@ export const ScoreSnippetTrigger: React.FC<ScoreSnippetTriggerProps> = ({
                 </h3>
                 {modalSubtitle && (
                   <p className="font-serif italic text-xs sm:text-sm text-stone-600">
-                    {modalSubtitle}
+                    {withoutSymphonyKeysInText(modalSubtitle)}
                   </p>
                 )}
               </div>
@@ -81,7 +83,7 @@ export const ScoreSnippetTrigger: React.FC<ScoreSnippetTriggerProps> = ({
               <div className="bg-white p-2 sm:p-3 rounded border border-stone-200 shadow-2xs">
                 <img
                   src={src}
-                  alt={alt}
+                  alt={withoutSymphonyKey(alt)}
                   className="w-full h-auto max-h-[76vh] object-contain mx-auto block"
                 />
               </div>
