@@ -86,7 +86,7 @@ export function splitRecordingReading(children:React.ReactNode){
  return {biography,works,overlays};
 }
 
-export function ReadingButton({label,children,movements}:{label:'CONTEXT'|'Biography';children:React.ReactNode;movements?:WorkReading['movements']}){
+export function ReadingButton({label,children,movements,showWorkTitle=false}:{showWorkTitle?:boolean;label:'CONTEXT'|'Biography';children:React.ReactNode;movements?:WorkReading['movements']}){
  const showOverview=label==='CONTEXT'&&!!movements?.length&&React.Children.toArray(children).length>0
   && textOf(children).trim()!==noWorkNotesMessage;
  const [open,setOpen]=useState(false);
@@ -119,7 +119,7 @@ export function ReadingButton({label,children,movements}:{label:'CONTEXT'|'Biogr
     if(label==='CONTEXT'){
      const headings=Array.from(trigger.current?.closest('article')?.querySelectorAll<HTMLElement>('.player-work-title')??[]);
      const heading=headings.reverse().find(item=>trigger.current&&Boolean(item.compareDocumentPosition(trigger.current)&Node.DOCUMENT_POSITION_FOLLOWING));
-     setContextWork(heading?.dataset.contextWork??'');
+     setContextWork(heading?.dataset.contextWork??(showWorkTitle?heading?.textContent?.trim()??'':''));
     }
     setOpen(true);
    }} className="recording-reading-button">{label.toUpperCase()}</button>
@@ -155,7 +155,7 @@ export function RecordingLinks({work,biography,sample=false}:{work?:WorkReading;
  const movements=sample&&!hasNotes?undefined:work?.movements;
  return <div className="recording-score-snippets mt-4 mb-2">
   {work?.snippets}
-  <ReadingButton label="CONTEXT" movements={movements}>{hasNotes?work?.notes:!movements?.length&&<p className="font-serif text-lg">{noWorkNotesMessage}</p>}</ReadingButton>
+  <ReadingButton label="CONTEXT" movements={movements} showWorkTitle={sample&&hasNotes}>{hasNotes?work?.notes:!movements?.length&&<p className="font-serif text-lg">{noWorkNotesMessage}</p>}</ReadingButton>
   {biography!==undefined&&<ReadingButton label="Biography">{biography}</ReadingButton>}
  </div>;
 }
