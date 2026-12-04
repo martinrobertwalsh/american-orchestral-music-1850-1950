@@ -675,3 +675,11 @@ button.player-composer-return[aria-label='Composer index']:focus-visible{outline
   margin-inline: auto;
   justify-content: center !important;
 }
+/* Chadwick: align the heading and navigation with the player's left edge. */
+[aria-label="Music collection"] #george-whitefield-chadwick-post .player-details.player-details-work-first {
+  padding-left: 0;
+  text-align: left;
+}
+[aria-label="Music collection"] #george-whitefield-chadwick-post :is(.recording-movement-buttons, .recording-score-snippets) {
+  justify-content: flex-start !important;
+}
