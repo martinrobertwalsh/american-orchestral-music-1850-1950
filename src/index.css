@@ -694,3 +694,4 @@ button.player-composer-return[aria-label='Composer index']:focus-visible{outline
   margin: 0 !important;
 }
 .country-collection-tabs { padding-right: 3.5rem; }
+.country-collection-bar > #carousel-top-controls { margin-right: 3.5rem; }
