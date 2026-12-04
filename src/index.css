@@ -683,18 +683,6 @@ button.player-composer-return[aria-label='Composer index']:focus-visible{outline
 [aria-label="Music collection"] #george-whitefield-chadwick-post :is(.recording-movement-buttons, .recording-score-snippets) {
   justify-content: flex-start !important;
 }
-/* Keep the US flag at the far right of the collection bar. */
-.country-collection-bar { position: relative; }
-[aria-label="Music collection"] .country-collection-name {
-  position: absolute !important;
-  right: 0;
-  left: auto !important;
-  top: calc(50% - .5rem);
-  transform: translateY(-50%) !important;
-  margin: 0 !important;
-}
-.country-collection-tabs { padding-right: 3.5rem; }
-.country-collection-bar > #carousel-top-controls { margin-right: 3.5rem; }
 
 /* Collection switching belongs on the composer list, not the recording page. */
 [aria-label="Music collection"]:has(.archive-audio-work-first) .country-collection-tabs > button { display: none; }
