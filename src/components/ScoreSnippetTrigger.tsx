@@ -41,7 +41,7 @@ export const ScoreSnippetTrigger: React.FC<ScoreSnippetTriggerProps> = ({
       >
         <span className="shrink-0 text-base leading-none" aria-hidden="true">♫</span>
         <span className="underline decoration-amber-800/40 underline-offset-4 group-hover:decoration-amber-900">
-          Score snippet
+          Score snippets
         </span>
       </button>
 
