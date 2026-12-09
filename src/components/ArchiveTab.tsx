@@ -1,3 +1,4 @@
+const ArthurShepherdPost=React.lazy(()=>import('./ArthurShepherdPost').then(module=>({default:module.ArthurShepherdPost})));
 const HenryKimballHadleyPost=React.lazy(()=>import('./HenryKimballHadleyPost').then(module=>({default:module.HenryKimballHadleyPost})));
 import React, { useState, useEffect, useRef } from 'react';
 const GeorgeWhitefieldChadwickPost=React.lazy(()=>import('./GeorgeWhitefieldChadwickPost').then(module=>({default:module.GeorgeWhitefieldChadwickPost})));
@@ -17,6 +18,7 @@ export interface ArchiveArticle {
 }
 
 export const ARCHIVE_ARTICLES: ArchiveArticle[] = [
+ {id:'arthur-shepherd',name:'Arthur Shepherd',dates:'1880–1958',image:import.meta.env.BASE_URL+'assets/aistudio/arthur-shepherd.webp',quote:'',notableWork:'Overture to a Drama (1919)',tags:['Arthur Shepherd','Overture to a Drama','Cleveland']},
  {id:'hadley',name:'Henry Kimball Hadley',dates:'1871–1937',image:import.meta.env.BASE_URL+'assets/aistudio/hadley_portrait.webp?v=1',quote:'',notableWork:'Symphony No. 1 — Youth and Life (1897) · Symphonic Fantasia (1904)',tags:['Henry Kimball Hadley']},
   {
     id: 'chadwick',
@@ -102,6 +104,7 @@ export const ArchiveTab: React.FC<ArchiveTabProps> = ({ initialArticleId = null 
     window.scrollTo({ top: 380, behavior: 'smooth' });
   };
 
+ if(selectedArticleId==='arthur-shepherd')return <ArthurShepherdPost/>;
  if(selectedArticleId==='hadley')return <HenryKimballHadleyPost onBack={handleBackToCarousel}/>;
   // Selected Article Views
   if (selectedArticleId === 'chadwick') {
