@@ -1,4 +1,3 @@
-import {NewEnglandConservatoryLink} from './NewEnglandConservatoryLink';
 import {CompactRecordingPage} from './CompactRecordingPage';
 import {ArchiveAudioPlayer} from './ArchiveAudioPlayer';
 import React, { useState } from 'react';
@@ -80,7 +79,7 @@ export const GeorgeWhitefieldChadwickPost: React.FC<GeorgeWhitefieldChadwickPost
           <div className="flex-1 min-w-0 w-full flex flex-col gap-5">
             {/* Audio Realisation Work-Page Selector */}
             <p className="font-serif text-stone-800 text-lg sm:text-xl leading-relaxed text-left first-letter:text-5xl first-letter:font-bold first-letter:text-stone-900 first-letter:float-left first-letter:mr-3 first-letter:mt-1 first-letter:leading-none">
-              George Whitefield Chadwick was an American composer, organist and teacher who helped shape Boston&rsquo;s musical life in the late Romantic era. Born in Lowell, Massachusetts, he studied with Carl Reinecke and Salomon Jadassohn in Leipzig and with Josef Rheinberger in Munich. He returned to Boston in 1880 and became director of the <NewEnglandConservatoryLink/> in 1897.
+              George Whitefield Chadwick was an American composer, organist and teacher who helped shape Boston&rsquo;s musical life in the late Romantic era. Born in Lowell, Massachusetts, he studied with Carl Reinecke and Salomon Jadassohn in Leipzig and with Josef Rheinberger in Munich. He returned to Boston in 1880 and became director of the New England Conservatory in 1897.
             </p>
           </div>
         </div>
