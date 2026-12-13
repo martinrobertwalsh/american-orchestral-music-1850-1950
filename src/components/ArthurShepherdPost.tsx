@@ -1,3 +1,4 @@
+import {NewEnglandConservatoryLink} from './NewEnglandConservatoryLink';
 import React,{useState} from 'react';
 import {CompactRecordingPage} from './CompactRecordingPage';
 import {ArchiveAudioPlayer} from './ArchiveAudioPlayer';
@@ -6,7 +7,7 @@ const asset=(file:string)=>import.meta.env.BASE_URL+'assets/aistudio/'+file;
 export function ArthurShepherdPost(){const [snippet,setSnippet]=useState(false);return <CompactRecordingPage><article id="arthur-shepherd-post" className="w-full bg-[#FAF8F5] text-stone-900 py-12 px-4 sm:px-6 lg:px-8">
 <h1 className="font-serif text-3xl">Arthur Shepherd (1880–1958)</h1>
 <section className="font-serif text-lg leading-relaxed space-y-4">
-<p>Arthur Shepherd was an American composer, conductor and teacher, born in Paris, Idaho, in 1880. He studied at the New England Conservatory in Boston, then began his professional career in Salt Lake City as a pianist, teacher and conductor. He later returned to Boston to teach at the conservatory.</p>
+<p>Arthur Shepherd was an American composer, conductor and teacher, born in Paris, Idaho, in 1880. He studied at the <NewEnglandConservatoryLink/> in Boston, then began his professional career in Salt Lake City as a pianist, teacher and conductor. He later returned to Boston to teach at the conservatory.</p>
 <p>After serving as an army bandleader in France during the First World War, Shepherd moved to Cleveland in 1920. He became assistant conductor of the Cleveland Orchestra under Nikolai Sokoloff and edited its programme books. He subsequently taught at Western Reserve University, where he headed the music department, retiring from teaching in 1950.</p>
 <p>His music combines a grounding in European concert traditions with an interest in American subjects. His output includes the symphony <strong>Horizons</strong>, overtures, chamber music, songs and choral works. Shepherd died in Cleveland in January 1958.</p>
 
