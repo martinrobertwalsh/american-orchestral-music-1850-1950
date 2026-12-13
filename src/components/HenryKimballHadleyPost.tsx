@@ -96,7 +96,7 @@ export const HenryKimballHadleyPost: React.FC<HenryKimballHadleyPostProps> = ({
           <div className="flex-1 min-w-0 w-full flex flex-col gap-5">
             {/* Audio Realisations Work-Page Selector */}
             <p className="font-serif text-stone-800 text-lg sm:text-xl leading-relaxed text-left first-letter:text-5xl first-letter:font-bold first-letter:text-stone-900 first-letter:float-left first-letter:mr-3 first-letter:mt-1 first-letter:leading-none">
-              Henry Kimball Hadley (1871–1937) was an American composer and conductor whose career helped establish orchestral music in the United States. Born in Somerville, Massachusetts, on 20 December 1871, he received his earliest musical training from his father before studying composition with George Whitefield Chadwick. Further studies took him to Vienna, where he worked with Eusebius Mandyczewski, and later to Munich to study with Ludwig Thuille.
+              Henry Kimball Hadley (1871–1937) was an American composer and conductor whose career helped establish orchestral music in the United States. Born in Somerville, Massachusetts, on 20 December 1871, he received his earliest musical training from his father before studying composition with <a href={import.meta.env.BASE_URL+'share/archive/chadwick/'} className="font-bold text-amber-900 underline underline-offset-4 hover:text-amber-700">George Whitefield Chadwick</a>. Further studies took him to Vienna, where he worked with Eusebius Mandyczewski, and later to Munich to study with Ludwig Thuille.
             </p>
           </div>
         </div>
