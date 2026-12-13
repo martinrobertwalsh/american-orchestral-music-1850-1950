@@ -9,7 +9,7 @@ export function ArthurShepherdPost(){const [snippet,setSnippet]=useState(false);
 <p>Arthur Shepherd was an American composer, conductor and teacher, born in Paris, Idaho, in 1880. He studied at the New England Conservatory in Boston, then began his professional career in Salt Lake City as a pianist, teacher and conductor. He later returned to Boston to teach at the conservatory.</p>
 <p>After serving as an army bandleader in France during the First World War, Shepherd moved to Cleveland in 1920. He became assistant conductor of the Cleveland Orchestra under Nikolai Sokoloff and edited its programme books. He subsequently taught at Western Reserve University, where he headed the music department, retiring from teaching in 1950.</p>
 <p>His music combines a grounding in European concert traditions with an interest in American subjects. His output includes the symphony <strong>Horizons</strong>, overtures, chamber music, songs and choral works. Shepherd died in Cleveland in January 1958.</p>
-<p className="text-sm">Biographical source: <a href="https://clevelandartsprize.org/artists/arthur-shepherd/" target="_blank" rel="noreferrer">Cleveland Arts Prize</a>.</p>
+
 </section>
 <ArchiveAudioPlayer title="Arthur Shepherd - Overture to a Drama (1919)" src="https://archive.org/download/shepherd-overture-to-a-drama/Shepherd%20Overture%20to%20a%20Drama.mp3" showBack/>
 <section data-work-about={0} className="font-serif text-lg leading-relaxed space-y-4">
