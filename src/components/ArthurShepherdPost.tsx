@@ -15,7 +15,7 @@ export function ArthurShepherdPost(){const [snippet,setSnippet]=useState(false);
 <ArchiveAudioPlayer title="Arthur Shepherd - Overture to a Drama (1919)" src="https://archive.org/download/shepherd-overture-to-a-drama/Shepherd%20Overture%20to%20a%20Drama.mp3" showBack/>
 <section data-work-about={0} className="font-serif text-lg leading-relaxed space-y-4">
 <h2>Overture to a Drama (1919)</h2>
-<button type="button" onClick={()=>setSnippet(true)}>♫ Score snippets</button>
+<button type="button" onClick={()=>setSnippet(true)}>♫ Score snippet</button>
 <p><strong>Overture to a Drama</strong> dates from 1919, around the end of Shepherd’s wartime service and shortly before his move to Cleveland. Baker’s Biographical Dictionary lists a Cleveland performance on 27 March 1924. The supplied printed score bears a 1925 copyright notice from C. C. Birchard &amp; Company.</p>
 <p>The score begins Allegro energico. Its opening pages bring together rapid woodwind and harp figures, sustained lower strings and a prominent horn entry. The large orchestra includes expanded woodwind and brass, percussion and two harps. These pages introduce the overture’s energetic orchestral character without identifying a particular play or dramatic narrative.</p>
 <p className="text-sm">Work details: <a href="https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/shepherd-arthur" target="_blank" rel="noreferrer">Baker’s Biographical Dictionary of Musicians</a> and the supplied score.</p>
